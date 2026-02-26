@@ -1,0 +1,1121 @@
+<!doctype html>
+<html data-n-head-ssr lang="fr" data-n-head="%7B%22lang%22:%7B%22ssr%22:%22fr%22%7D%7D">
+  
+<!-- Mirrored from data.ademe.fr/datasets by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:07 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head >
+    <meta data-n-head="ssr" charset="utf-8"><meta data-n-head="ssr" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui"><meta data-n-head="ssr" name="twitter:card" content="summary"><meta data-n-head="ssr" property="og:locale" content="fr_FR"><meta data-n-head="ssr" data-hid="og:image" property="og:image" content="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/home?draft=false&amp;hash=fit-c9484ba6c9.png"><meta data-n-head="ssr" data-hid="og:image:width" property="og:image:width" content="567"><meta data-n-head="ssr" data-hid="og:image:height" property="og:image:height" content="383"><meta data-n-head="ssr" data-hid="description" name="description" content="Trouvez facilement toutes les données que nous avons publiées grâce à notre moteur de recherche."><meta data-n-head="ssr" data-hid="og:url" property="og:url" content="datasets.html"><meta data-n-head="ssr" data-hid="og:title" property="og:title" content="Données - Portail open data de l&#x27;ADEME"><meta data-n-head="ssr" data-hid="og:description" property="og:description" content="Trouvez facilement toutes les données que nous avons publiées grâce à notre moteur de recherche."><meta data-n-head="ssr" data-hid="og:type" property="og:type" content="website"><title>Données - Portail open data de l&#x27;ADEME</title><base ><link data-n-head="ssr" rel="canonical" href="datasets.html"><link data-n-head="ssr" rel="icon" type="image/x-icon" href="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/favicon?draft=false&amp;hash=fit-d7749fd80a.png"><style data-n-head="ssr" vmid="config-style" type="text/css">
+html {
+  overflow-y: scroll !important;
+}
+
+.v-application#app.theme--light#app {
+  background: #FFFFFF;
+}
+
+.v-btn.primary.theme--light.v-btn--has-bg {
+  background: linear-gradient(90deg, #0d47a2 0%, #093273 100%);
+}
+
+/* TODO: the next 3 rules should be deprecated and replaced by explicit coloring of buttons in components (as done in nav-link component) */
+.v-application#app.theme--light .v-btn.primary.v-btn--has-bg {
+  border: 1px solid #093273 !important;
+}
+.v-btn.secondary.theme--light.v-btn--has-bg {
+  background-color: #1775c8 !important;
+}
+.v-btn.tertiary.theme--light.v-btn--has-bg {
+  background-color: #1775c8 !important;
+}
+
+/* Apply fonts */
+@font-face {
+    font-family: 'font1';
+    src: url('https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/font1?draft=false&amp;hash=eb551203b0') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'font2';
+    src: url('https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/font2?draft=false&amp;hash=f927ded015') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+    .v-application#app {
+    font-family: "font1" !important;
+    }
+    .v-application#app .text-subtitle-1, .v-application#app .text-subtitle-2, .v-application#app .text-body-1, .v-application#app .text-button, .v-application#app .text-caption, .v-application#app .text-overline  {
+    font-family: "font1" !important;
+    }
+    .v-application#app .text-h1, .v-application#app .text-h2, .v-application#app .text-h3, .v-application#app .text-h4, .v-application#app .text-h5, .v-application#app .text-h6 {
+    font-family: "font2" !important;
+    }
+
+    /* older typography classes */
+    .v-application#app .subheading, .v-application#app .body-2, .v-application#app .body-1, .v-application#app .button, .v-application#app .caption, .v-application#app .overline {
+    font-family: "font1" !important;
+    }
+    .v-application#app .display-4, .v-application#app .display-3, .v-application#app .display-2, .v-application#app .display-1, .v-application#app .headline, .v-application#app .title {
+    font-family: "font2" !important;
+    }
+      
+
+      .v-application#app a {
+        text-decoration: none;
+      }
+
+        p>a:not(.v-btn),
+        .underline-link {
+          display: inline-block;
+          position: relative;
+        }
+        p>a:not(.v-btn):after,
+        .underline-link:after {
+          content: '';
+          position: absolute;
+          width: 45px;
+          transform: scaleX(0);
+          height: 3px;
+          bottom: 0;
+          left: 0;
+          background-color: #0d47a2;
+          transform-origin: bottom left;
+          transition: transform 0.25s ease-out;
+        }
+        .page-element a:hover:after,
+        p>a:hover:after,
+        .underline-link:hover:after,
+        .underline-link-hover:after {
+          transform: scaleX(1);
+          transform-origin: bottom left;
+          background-color: #093273;
+        }
+        .underline-link.underline-link-partial:after {
+          transform: scaleX(1);
+        }
+        .underline-link.underline-link-partial:hover:after,
+        .underline-link-hover.underline-link-partial:after {
+          transform: scaleX(2);
+        }
+        
+
+/* some police tuning */
+.v-application#app a:not(.v-tab):not(.v-list-item):not(.v-card--link) {
+  color: #0d47a2;
+}
+.v-application#app a:not(.v-tab):not(.v-list-item):not(.v-card--link):hover {
+  color: #093273;
+}
+.v-application#app .area--dark a,
+.v-application#app .area--dark a:not(.v-tab):not(.v-list-item):not(.v-card--link),
+.v-application#app .area--dark a:not(.v-tab):not(.v-list-item):not(.v-card--link):hover,
+.v-application#app .area--dark h3,
+.v-application#app .area--dark span {
+  color: white;
+}
+.v-application#app .v-btn:not(.v-btn--outlined).primary,
+.v-application#app .v-btn:not(.v-btn--outlined).secondary,
+.v-application#app .v-btn:not(.v-btn--outlined).accent,
+.v-application#app .v-btn:not(.v-btn--outlined).success,
+.v-application#app .v-btn:not(.v-btn--outlined).error,
+.v-application#app .v-btn:not(.v-btn--outlined).warning,
+.v-application#app .v-btn:not(.v-btn--outlined).info {
+  color: white;
+}
+.v-application#app .theme--dark.v-list a {
+  color: white;
+}
+.v-application#app .area--light a:not(.v-tab):not(.v-list-item),
+.v-application#app .area--light h3,
+.v-application#app .area--light span,
+.v-application#app .area--light .v-tabs-bar.primary .v-tab--active {
+  color: #0d47a2!important;
+}
+.v-application#app .primary--text {
+  color: #0d47a2!important;
+}
+.v-application#app .primary-darker--text {
+  color: #093273!important;
+}
+.v-application#app .secondary--text {
+  color: #1775c8!important;
+}
+.v-application#app .tertiary--text {
+  color: #1775c8!important;
+}
+
+/* style of the main app bar */
+
+        .theme--light.v-app-bar.main-app-bar.v-toolbar.v-sheet {
+          background: rgba(255, 255, 255, 0.9);
+        }
+        
+
+/* style of the personal and partner navigation bars */
+
+      .v-application#app.theme--light.personal-space .navigation-left {
+        border-right: 1px solid #093273 !important;
+        background: linear-gradient(90deg, #093273 0%, #2660bb 100%);
+      }
+      
+
+      .v-application#app.theme--light.partner-space .navigation-left {
+        border-right: 1px solid #093273 !important;
+        background: linear-gradient(90deg, #093273 0%, #2660bb 100%);
+      }
+      
+
+/* default radius */
+.v-application#app .v-sheet.v-card,
+.v-application#app .v-text-field--outlined:not(.v-text-field--rounded),
+.v-application#app .v-text-field--solo:not(.v-text-field--rounded),
+.v-application#app .v-btn:not(.v-btn--rounded):not(.v-btn--text):not(.v-btn--fab):not(.v-btn--icon) {
+  border-radius: 4px;
+}
+.v-application#app .v-chip.v-chip--label {
+  border-radius: 4px !important;
+}
+.v-application#app .v-btn-toggle > .v-btn.v-btn:first-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.v-application#app .v-btn-toggle > .v-btn.v-btn:last-child {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.v-application#app .v-menu__content {
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.v-application#app .v-sheet.v-card.v-sheet--shaped {
+  border-top-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+.v-application#app .theme--light.v-sheet.primary-outlined {
+  border: 2px solid #0d47a2;
+}
+
+/* used to display descriptions in cards with bottom gradient */
+
+      .card-gradient-desc170 {
+        position: relative;
+      }
+      .card-gradient-desc170:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:170px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 76%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc130 {
+        position: relative;
+      }
+      .card-gradient-desc130:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:130px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 69%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc90 {
+        position: relative;
+      }
+      .card-gradient-desc90:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:90px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 56%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc70 {
+        position: relative;
+      }
+      .card-gradient-desc70:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:70px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 43%, #FAFAFA);
+      }
+      
+
+/* footer style */
+
+
+/* home page style */
+#app .nav-home-search input::placeholder {
+  color: #0d47a2;
+  font-weight: bold;
+}
+#app .nav-home-search .v-input__icon--append button {
+  color: #0d47a2;
+}
+        </style><style data-n-head="vuetify" type="text/css" id="vuetify-theme-stylesheet" nonce="undefined">.v-application a { color: #0d47a2; }
+.v-application .primary {
+  background-color: #0d47a2 !important;
+  border-color: #0d47a2 !important;
+}
+.v-application .primary--text {
+  color: #0d47a2 !important;
+  caret-color: #0d47a2 !important;
+}
+.v-application .primary.lighten-5 {
+  background-color: #b3c6ff !important;
+  border-color: #b3c6ff !important;
+}
+.v-application .primary--text.text--lighten-5 {
+  color: #b3c6ff !important;
+  caret-color: #b3c6ff !important;
+}
+.v-application .primary.lighten-4 {
+  background-color: #96abff !important;
+  border-color: #96abff !important;
+}
+.v-application .primary--text.text--lighten-4 {
+  color: #96abff !important;
+  caret-color: #96abff !important;
+}
+.v-application .primary.lighten-3 {
+  background-color: #7890f6 !important;
+  border-color: #7890f6 !important;
+}
+.v-application .primary--text.text--lighten-3 {
+  color: #7890f6 !important;
+  caret-color: #7890f6 !important;
+}
+.v-application .primary.lighten-2 {
+  background-color: #5b77da !important;
+  border-color: #5b77da !important;
+}
+.v-application .primary--text.text--lighten-2 {
+  color: #5b77da !important;
+  caret-color: #5b77da !important;
+}
+.v-application .primary.lighten-1 {
+  background-color: #3b5ebd !important;
+  border-color: #3b5ebd !important;
+}
+.v-application .primary--text.text--lighten-1 {
+  color: #3b5ebd !important;
+  caret-color: #3b5ebd !important;
+}
+.v-application .primary.darken-1 {
+  background-color: #003187 !important;
+  border-color: #003187 !important;
+}
+.v-application .primary--text.text--darken-1 {
+  color: #003187 !important;
+  caret-color: #003187 !important;
+}
+.v-application .primary.darken-2 {
+  background-color: #001d6d !important;
+  border-color: #001d6d !important;
+}
+.v-application .primary--text.text--darken-2 {
+  color: #001d6d !important;
+  caret-color: #001d6d !important;
+}
+.v-application .primary.darken-3 {
+  background-color: #000454 !important;
+  border-color: #000454 !important;
+}
+.v-application .primary--text.text--darken-3 {
+  color: #000454 !important;
+  caret-color: #000454 !important;
+}
+.v-application .primary.darken-4 {
+  background-color: #00003d !important;
+  border-color: #00003d !important;
+}
+.v-application .primary--text.text--darken-4 {
+  color: #00003d !important;
+  caret-color: #00003d !important;
+}
+.v-application .secondary {
+  background-color: #1e88e5 !important;
+  border-color: #1e88e5 !important;
+}
+.v-application .secondary--text {
+  color: #1e88e5 !important;
+  caret-color: #1e88e5 !important;
+}
+.v-application .secondary.lighten-5 {
+  background-color: #cfffff !important;
+  border-color: #cfffff !important;
+}
+.v-application .secondary--text.text--lighten-5 {
+  color: #cfffff !important;
+  caret-color: #cfffff !important;
+}
+.v-application .secondary.lighten-4 {
+  background-color: #b0f5ff !important;
+  border-color: #b0f5ff !important;
+}
+.v-application .secondary--text.text--lighten-4 {
+  color: #b0f5ff !important;
+  caret-color: #b0f5ff !important;
+}
+.v-application .secondary.lighten-3 {
+  background-color: #91d8ff !important;
+  border-color: #91d8ff !important;
+}
+.v-application .secondary--text.text--lighten-3 {
+  color: #91d8ff !important;
+  caret-color: #91d8ff !important;
+}
+.v-application .secondary.lighten-2 {
+  background-color: #70bdff !important;
+  border-color: #70bdff !important;
+}
+.v-application .secondary--text.text--lighten-2 {
+  color: #70bdff !important;
+  caret-color: #70bdff !important;
+}
+.v-application .secondary.lighten-1 {
+  background-color: #4da2ff !important;
+  border-color: #4da2ff !important;
+}
+.v-application .secondary--text.text--lighten-1 {
+  color: #4da2ff !important;
+  caret-color: #4da2ff !important;
+}
+.v-application .secondary.darken-1 {
+  background-color: #006fc9 !important;
+  border-color: #006fc9 !important;
+}
+.v-application .secondary--text.text--darken-1 {
+  color: #006fc9 !important;
+  caret-color: #006fc9 !important;
+}
+.v-application .secondary.darken-2 {
+  background-color: #0057ad !important;
+  border-color: #0057ad !important;
+}
+.v-application .secondary--text.text--darken-2 {
+  color: #0057ad !important;
+  caret-color: #0057ad !important;
+}
+.v-application .secondary.darken-3 {
+  background-color: #004092 !important;
+  border-color: #004092 !important;
+}
+.v-application .secondary--text.text--darken-3 {
+  color: #004092 !important;
+  caret-color: #004092 !important;
+}
+.v-application .secondary.darken-4 {
+  background-color: #002b78 !important;
+  border-color: #002b78 !important;
+}
+.v-application .secondary--text.text--darken-4 {
+  color: #002b78 !important;
+  caret-color: #002b78 !important;
+}
+.v-application .accent {
+  background-color: #ff9800 !important;
+  border-color: #ff9800 !important;
+}
+.v-application .accent--text {
+  color: #ff9800 !important;
+  caret-color: #ff9800 !important;
+}
+.v-application .accent.lighten-5 {
+  background-color: #ffffa2 !important;
+  border-color: #ffffa2 !important;
+}
+.v-application .accent--text.text--lighten-5 {
+  color: #ffffa2 !important;
+  caret-color: #ffffa2 !important;
+}
+.v-application .accent.lighten-4 {
+  background-color: #ffff85 !important;
+  border-color: #ffff85 !important;
+}
+.v-application .accent--text.text--lighten-4 {
+  color: #ffff85 !important;
+  caret-color: #ffff85 !important;
+}
+.v-application .accent.lighten-3 {
+  background-color: #ffeb69 !important;
+  border-color: #ffeb69 !important;
+}
+.v-application .accent--text.text--lighten-3 {
+  color: #ffeb69 !important;
+  caret-color: #ffeb69 !important;
+}
+.v-application .accent.lighten-2 {
+  background-color: #ffcf4d !important;
+  border-color: #ffcf4d !important;
+}
+.v-application .accent--text.text--lighten-2 {
+  color: #ffcf4d !important;
+  caret-color: #ffcf4d !important;
+}
+.v-application .accent.lighten-1 {
+  background-color: #ffb32f !important;
+  border-color: #ffb32f !important;
+}
+.v-application .accent--text.text--lighten-1 {
+  color: #ffb32f !important;
+  caret-color: #ffb32f !important;
+}
+.v-application .accent.darken-1 {
+  background-color: #df7e00 !important;
+  border-color: #df7e00 !important;
+}
+.v-application .accent--text.text--darken-1 {
+  color: #df7e00 !important;
+  caret-color: #df7e00 !important;
+}
+.v-application .accent.darken-2 {
+  background-color: #bf6400 !important;
+  border-color: #bf6400 !important;
+}
+.v-application .accent--text.text--darken-2 {
+  color: #bf6400 !important;
+  caret-color: #bf6400 !important;
+}
+.v-application .accent.darken-3 {
+  background-color: #a14c00 !important;
+  border-color: #a14c00 !important;
+}
+.v-application .accent--text.text--darken-3 {
+  color: #a14c00 !important;
+  caret-color: #a14c00 !important;
+}
+.v-application .accent.darken-4 {
+  background-color: #843300 !important;
+  border-color: #843300 !important;
+}
+.v-application .accent--text.text--darken-4 {
+  color: #843300 !important;
+  caret-color: #843300 !important;
+}
+.v-application .error {
+  background-color: #d50000 !important;
+  border-color: #d50000 !important;
+}
+.v-application .error--text {
+  color: #d50000 !important;
+  caret-color: #d50000 !important;
+}
+.v-application .error.lighten-5 {
+  background-color: #ffb082 !important;
+  border-color: #ffb082 !important;
+}
+.v-application .error--text.text--lighten-5 {
+  color: #ffb082 !important;
+  caret-color: #ffb082 !important;
+}
+.v-application .error.lighten-4 {
+  background-color: #ff9268 !important;
+  border-color: #ff9268 !important;
+}
+.v-application .error--text.text--lighten-4 {
+  color: #ff9268 !important;
+  caret-color: #ff9268 !important;
+}
+.v-application .error.lighten-3 {
+  background-color: #ff754e !important;
+  border-color: #ff754e !important;
+}
+.v-application .error--text.text--lighten-3 {
+  color: #ff754e !important;
+  caret-color: #ff754e !important;
+}
+.v-application .error.lighten-2 {
+  background-color: #ff5736 !important;
+  border-color: #ff5736 !important;
+}
+.v-application .error--text.text--lighten-2 {
+  color: #ff5736 !important;
+  caret-color: #ff5736 !important;
+}
+.v-application .error.lighten-1 {
+  background-color: #f6361d !important;
+  border-color: #f6361d !important;
+}
+.v-application .error--text.text--lighten-1 {
+  color: #f6361d !important;
+  caret-color: #f6361d !important;
+}
+.v-application .error.darken-1 {
+  background-color: #b40000 !important;
+  border-color: #b40000 !important;
+}
+.v-application .error--text.text--darken-1 {
+  color: #b40000 !important;
+  caret-color: #b40000 !important;
+}
+.v-application .error.darken-2 {
+  background-color: #950000 !important;
+  border-color: #950000 !important;
+}
+.v-application .error--text.text--darken-2 {
+  color: #950000 !important;
+  caret-color: #950000 !important;
+}
+.v-application .error.darken-3 {
+  background-color: #770000 !important;
+  border-color: #770000 !important;
+}
+.v-application .error--text.text--darken-3 {
+  color: #770000 !important;
+  caret-color: #770000 !important;
+}
+.v-application .error.darken-4 {
+  background-color: #5c0000 !important;
+  border-color: #5c0000 !important;
+}
+.v-application .error--text.text--darken-4 {
+  color: #5c0000 !important;
+  caret-color: #5c0000 !important;
+}
+.v-application .info {
+  background-color: #2196f3 !important;
+  border-color: #2196f3 !important;
+}
+.v-application .info--text {
+  color: #2196f3 !important;
+  caret-color: #2196f3 !important;
+}
+.v-application .info.lighten-5 {
+  background-color: #d4ffff !important;
+  border-color: #d4ffff !important;
+}
+.v-application .info--text.text--lighten-5 {
+  color: #d4ffff !important;
+  caret-color: #d4ffff !important;
+}
+.v-application .info.lighten-4 {
+  background-color: #b5ffff !important;
+  border-color: #b5ffff !important;
+}
+.v-application .info--text.text--lighten-4 {
+  color: #b5ffff !important;
+  caret-color: #b5ffff !important;
+}
+.v-application .info.lighten-3 {
+  background-color: #95e8ff !important;
+  border-color: #95e8ff !important;
+}
+.v-application .info--text.text--lighten-3 {
+  color: #95e8ff !important;
+  caret-color: #95e8ff !important;
+}
+.v-application .info.lighten-2 {
+  background-color: #75ccff !important;
+  border-color: #75ccff !important;
+}
+.v-application .info--text.text--lighten-2 {
+  color: #75ccff !important;
+  caret-color: #75ccff !important;
+}
+.v-application .info.lighten-1 {
+  background-color: #51b0ff !important;
+  border-color: #51b0ff !important;
+}
+.v-application .info--text.text--lighten-1 {
+  color: #51b0ff !important;
+  caret-color: #51b0ff !important;
+}
+.v-application .info.darken-1 {
+  background-color: #007cd6 !important;
+  border-color: #007cd6 !important;
+}
+.v-application .info--text.text--darken-1 {
+  color: #007cd6 !important;
+  caret-color: #007cd6 !important;
+}
+.v-application .info.darken-2 {
+  background-color: #0064ba !important;
+  border-color: #0064ba !important;
+}
+.v-application .info--text.text--darken-2 {
+  color: #0064ba !important;
+  caret-color: #0064ba !important;
+}
+.v-application .info.darken-3 {
+  background-color: #004d9f !important;
+  border-color: #004d9f !important;
+}
+.v-application .info--text.text--darken-3 {
+  color: #004d9f !important;
+  caret-color: #004d9f !important;
+}
+.v-application .info.darken-4 {
+  background-color: #003784 !important;
+  border-color: #003784 !important;
+}
+.v-application .info--text.text--darken-4 {
+  color: #003784 !important;
+  caret-color: #003784 !important;
+}
+.v-application .success {
+  background-color: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+}
+.v-application .success--text {
+  color: #2e7d32 !important;
+  caret-color: #2e7d32 !important;
+}
+.v-application .success.lighten-5 {
+  background-color: #b8ffb2 !important;
+  border-color: #b8ffb2 !important;
+}
+.v-application .success--text.text--lighten-5 {
+  color: #b8ffb2 !important;
+  caret-color: #b8ffb2 !important;
+}
+.v-application .success.lighten-4 {
+  background-color: #9ceb97 !important;
+  border-color: #9ceb97 !important;
+}
+.v-application .success--text.text--lighten-4 {
+  color: #9ceb97 !important;
+  caret-color: #9ceb97 !important;
+}
+.v-application .success.lighten-3 {
+  background-color: #80ce7c !important;
+  border-color: #80ce7c !important;
+}
+.v-application .success--text.text--lighten-3 {
+  color: #80ce7c !important;
+  caret-color: #80ce7c !important;
+}
+.v-application .success.lighten-2 {
+  background-color: #65b263 !important;
+  border-color: #65b263 !important;
+}
+.v-application .success--text.text--lighten-2 {
+  color: #65b263 !important;
+  caret-color: #65b263 !important;
+}
+.v-application .success.lighten-1 {
+  background-color: #4a974a !important;
+  border-color: #4a974a !important;
+}
+.v-application .success--text.text--lighten-1 {
+  color: #4a974a !important;
+  caret-color: #4a974a !important;
+}
+.v-application .success.darken-1 {
+  background-color: #0a631a !important;
+  border-color: #0a631a !important;
+}
+.v-application .success--text.text--darken-1 {
+  color: #0a631a !important;
+  caret-color: #0a631a !important;
+}
+.v-application .success.darken-2 {
+  background-color: #004b01 !important;
+  border-color: #004b01 !important;
+}
+.v-application .success--text.text--darken-2 {
+  color: #004b01 !important;
+  caret-color: #004b01 !important;
+}
+.v-application .success.darken-3 {
+  background-color: #003300 !important;
+  border-color: #003300 !important;
+}
+.v-application .success--text.text--darken-3 {
+  color: #003300 !important;
+  caret-color: #003300 !important;
+}
+.v-application .success.darken-4 {
+  background-color: #002100 !important;
+  border-color: #002100 !important;
+}
+.v-application .success--text.text--darken-4 {
+  color: #002100 !important;
+  caret-color: #002100 !important;
+}
+.v-application .warning {
+  background-color: #d81b60 !important;
+  border-color: #d81b60 !important;
+}
+.v-application .warning--text {
+  color: #d81b60 !important;
+  caret-color: #d81b60 !important;
+}
+.v-application .warning.lighten-5 {
+  background-color: #ffbbe4 !important;
+  border-color: #ffbbe4 !important;
+}
+.v-application .warning--text.text--lighten-5 {
+  color: #ffbbe4 !important;
+  caret-color: #ffbbe4 !important;
+}
+.v-application .warning.lighten-4 {
+  background-color: #ff9dc8 !important;
+  border-color: #ff9dc8 !important;
+}
+.v-application .warning--text.text--lighten-4 {
+  color: #ff9dc8 !important;
+  caret-color: #ff9dc8 !important;
+}
+.v-application .warning.lighten-3 {
+  background-color: #ff80ad !important;
+  border-color: #ff80ad !important;
+}
+.v-application .warning--text.text--lighten-3 {
+  color: #ff80ad !important;
+  caret-color: #ff80ad !important;
+}
+.v-application .warning.lighten-2 {
+  background-color: #ff6292 !important;
+  border-color: #ff6292 !important;
+}
+.v-application .warning--text.text--lighten-2 {
+  color: #ff6292 !important;
+  caret-color: #ff6292 !important;
+}
+.v-application .warning.lighten-1 {
+  background-color: #f74379 !important;
+  border-color: #f74379 !important;
+}
+.v-application .warning--text.text--lighten-1 {
+  color: #f74379 !important;
+  caret-color: #f74379 !important;
+}
+.v-application .warning.darken-1 {
+  background-color: #b90049 !important;
+  border-color: #b90049 !important;
+}
+.v-application .warning--text.text--darken-1 {
+  color: #b90049 !important;
+  caret-color: #b90049 !important;
+}
+.v-application .warning.darken-2 {
+  background-color: #9a0032 !important;
+  border-color: #9a0032 !important;
+}
+.v-application .warning--text.text--darken-2 {
+  color: #9a0032 !important;
+  caret-color: #9a0032 !important;
+}
+.v-application .warning.darken-3 {
+  background-color: #7b001e !important;
+  border-color: #7b001e !important;
+}
+.v-application .warning--text.text--darken-3 {
+  color: #7b001e !important;
+  caret-color: #7b001e !important;
+}
+.v-application .warning.darken-4 {
+  background-color: #5e0004 !important;
+  border-color: #5e0004 !important;
+}
+.v-application .warning--text.text--darken-4 {
+  color: #5e0004 !important;
+  caret-color: #5e0004 !important;
+}
+.v-application .admin {
+  background-color: #b71c1c !important;
+  border-color: #b71c1c !important;
+}
+.v-application .admin--text {
+  color: #b71c1c !important;
+  caret-color: #b71c1c !important;
+}
+.v-application .admin.lighten-5 {
+  background-color: #ffaf95 !important;
+  border-color: #ffaf95 !important;
+}
+.v-application .admin--text.text--lighten-5 {
+  color: #ffaf95 !important;
+  caret-color: #ffaf95 !important;
+}
+.v-application .admin.lighten-4 {
+  background-color: #ff937b !important;
+  border-color: #ff937b !important;
+}
+.v-application .admin--text.text--lighten-4 {
+  color: #ff937b !important;
+  caret-color: #ff937b !important;
+}
+.v-application .admin.lighten-3 {
+  background-color: #ff7762 !important;
+  border-color: #ff7762 !important;
+}
+.v-application .admin--text.text--lighten-3 {
+  color: #ff7762 !important;
+  caret-color: #ff7762 !important;
+}
+.v-application .admin.lighten-2 {
+  background-color: #f75b4a !important;
+  border-color: #f75b4a !important;
+}
+.v-application .admin--text.text--lighten-2 {
+  color: #f75b4a !important;
+  caret-color: #f75b4a !important;
+}
+.v-application .admin.lighten-1 {
+  background-color: #d73e32 !important;
+  border-color: #d73e32 !important;
+}
+.v-application .admin--text.text--lighten-1 {
+  color: #d73e32 !important;
+  caret-color: #d73e32 !important;
+}
+.v-application .admin.darken-1 {
+  background-color: #980005 !important;
+  border-color: #980005 !important;
+}
+.v-application .admin--text.text--darken-1 {
+  color: #980005 !important;
+  caret-color: #980005 !important;
+}
+.v-application .admin.darken-2 {
+  background-color: #7a0000 !important;
+  border-color: #7a0000 !important;
+}
+.v-application .admin--text.text--darken-2 {
+  color: #7a0000 !important;
+  caret-color: #7a0000 !important;
+}
+.v-application .admin.darken-3 {
+  background-color: #5e0000 !important;
+  border-color: #5e0000 !important;
+}
+.v-application .admin--text.text--darken-3 {
+  color: #5e0000 !important;
+  caret-color: #5e0000 !important;
+}
+.v-application .admin.darken-4 {
+  background-color: #480000 !important;
+  border-color: #480000 !important;
+}
+.v-application .admin--text.text--darken-4 {
+  color: #480000 !important;
+  caret-color: #480000 !important;
+}
+.v-application .tertiary {
+  background-color: #1e88e5 !important;
+  border-color: #1e88e5 !important;
+}
+.v-application .tertiary--text {
+  color: #1e88e5 !important;
+  caret-color: #1e88e5 !important;
+}
+.v-application .tertiary.lighten-5 {
+  background-color: #cfffff !important;
+  border-color: #cfffff !important;
+}
+.v-application .tertiary--text.text--lighten-5 {
+  color: #cfffff !important;
+  caret-color: #cfffff !important;
+}
+.v-application .tertiary.lighten-4 {
+  background-color: #b0f5ff !important;
+  border-color: #b0f5ff !important;
+}
+.v-application .tertiary--text.text--lighten-4 {
+  color: #b0f5ff !important;
+  caret-color: #b0f5ff !important;
+}
+.v-application .tertiary.lighten-3 {
+  background-color: #91d8ff !important;
+  border-color: #91d8ff !important;
+}
+.v-application .tertiary--text.text--lighten-3 {
+  color: #91d8ff !important;
+  caret-color: #91d8ff !important;
+}
+.v-application .tertiary.lighten-2 {
+  background-color: #70bdff !important;
+  border-color: #70bdff !important;
+}
+.v-application .tertiary--text.text--lighten-2 {
+  color: #70bdff !important;
+  caret-color: #70bdff !important;
+}
+.v-application .tertiary.lighten-1 {
+  background-color: #4da2ff !important;
+  border-color: #4da2ff !important;
+}
+.v-application .tertiary--text.text--lighten-1 {
+  color: #4da2ff !important;
+  caret-color: #4da2ff !important;
+}
+.v-application .tertiary.darken-1 {
+  background-color: #006fc9 !important;
+  border-color: #006fc9 !important;
+}
+.v-application .tertiary--text.text--darken-1 {
+  color: #006fc9 !important;
+  caret-color: #006fc9 !important;
+}
+.v-application .tertiary.darken-2 {
+  background-color: #0057ad !important;
+  border-color: #0057ad !important;
+}
+.v-application .tertiary--text.text--darken-2 {
+  color: #0057ad !important;
+  caret-color: #0057ad !important;
+}
+.v-application .tertiary.darken-3 {
+  background-color: #004092 !important;
+  border-color: #004092 !important;
+}
+.v-application .tertiary--text.text--darken-3 {
+  color: #004092 !important;
+  caret-color: #004092 !important;
+}
+.v-application .tertiary.darken-4 {
+  background-color: #002b78 !important;
+  border-color: #002b78 !important;
+}
+.v-application .tertiary--text.text--darken-4 {
+  color: #002b78 !important;
+  caret-color: #002b78 !important;
+}</style><link rel="preload" href="_nuxt/dfff57f4-5f684ed.js" as="script"><link rel="preload" href="_nuxt/3bd87d5.js" as="script"><link rel="preload" href="_nuxt/css/0e1f36c.css" as="style"><link rel="preload" href="_nuxt/0515138.js" as="script"><link rel="preload" href="_nuxt/css/704d84b.css" as="style"><link rel="preload" href="_nuxt/dfff57f4-1ff6dc0.js" as="script"><link rel="preload" href="_nuxt/css/0372ad1.css" as="style"><link rel="preload" href="_nuxt/dfff57f4-cd1be1c.js" as="script"><link rel="preload" href="_nuxt/css/47903a7.css" as="style"><link rel="preload" href="_nuxt/1a9b5bc.js" as="script"><link rel="preload" href="_nuxt/css/ae59b58.css" as="style"><link rel="preload" href="_nuxt/2a67dbe.js" as="script"><link rel="preload" href="_nuxt/css/632dc66.css" as="style"><link rel="preload" href="_nuxt/0601ae9.js" as="script"><link rel="preload" href="_nuxt/css/4180938.css" as="style"><link rel="preload" href="_nuxt/513efd3.js" as="script"><link rel="preload" href="http://data.ademe.fr/_nuxt/css/41bdf13.css" as="style"><link rel="preload" href="http://data.ademe.fr/_nuxt/dfff57f4-e804477.js" as="script"><link rel="stylesheet" href="_nuxt/css/0e1f36c.css"><link rel="stylesheet" href="_nuxt/css/704d84b.css"><link rel="stylesheet" href="_nuxt/css/0372ad1.css"><link rel="stylesheet" href="_nuxt/css/47903a7.css"><link rel="stylesheet" href="_nuxt/css/ae59b58.css"><link rel="stylesheet" href="_nuxt/css/632dc66.css"><link rel="stylesheet" href="_nuxt/css/4180938.css"><link rel="stylesheet" href="http://data.ademe.fr/_nuxt/css/41bdf13.css">
+  </head>
+  <body >
+    <div data-server-rendered="true" id="__nuxt"><!----><div id="__layout"><div data-app="true" id="app" class="v-application v-application--is-ltr theme--light"><div class="v-application--wrap"><!----> <header data-fetch-key="0" class="v-sheet theme--light elevation-6 v-toolbar v-toolbar--extended v-app-bar v-app-bar--fixed main-app-bar mb-3 app-bar-xs area--light app-bar-fluid" style="height:65px;margin-top:0px;transform:translateY(0px);left:0px;right:0px;max-height:192px;"><div class="v-toolbar__content" style="height:1px;"></div><div class="v-toolbar__extension" style="height:64px;"><div style="float:left;"><a href="../www.ademe.fr/index.html" target="blank" class="mr-3" style="height:56px;display:block;"><img src="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/logo?draft=false&amp;hash=fit-2e58cae358.png" alt="Portail open data de l'ADEME" style="max-height:56px;max-width:0px;"></a></div> <div class="row nav-tabs-or-menu mx-0" style="overflow:hidden;"><div class="v-menu" data-v-c6f29c1c><button type="button" title="Menu de navigation" class="font-weight-bold v-btn v-btn--text v-btn--tile theme--light v-size--default" style="height:64px;" data-v-c6f29c1c><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mx-1 mdi mdi-menu theme--light" data-v-c6f29c1c></i> <!----></span></button><!----></div> <div class="v-tabs v-tabs--centered theme--light" style="display:none;"><div role="tablist" class="v-item-group theme--light v-slide-group v-tabs-bar v-tabs-bar--is-mobile primary--text transparent" style="height:64px;"><div class="v-slide-group__prev v-slide-group__prev--disabled"><!----></div><div class="v-slide-group__wrapper"><div class="v-slide-group__content v-tabs-bar__content"><div class="v-tabs-slider-wrapper" style="transition:none;"><div class="v-tabs-slider"></div></div> <a href="index.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Accueil
+    </a> <!----><a href="datasets.html" aria-current="page" tabindex="0" aria-selected="false" role="tab" class="v-tab--active v-tab font-weight-bold grey--text text--darken-3">
+      Données
+    </a> <!----><a href="applications.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Visualisations
+    </a> <!----><a href="pages/dpe.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Info DPE
+    </a> <!----><a href="pages/faq.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      FAQ
+    </a> <!----><a href="contact.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Contact
+    </a> <!----></div></div><div class="v-slide-group__next v-slide-group__next--disabled"><!----></div></div></div></div> <div class="v-toolbar__items"><!----> <!----></div></div></header> <main class="v-main mt-3" style="padding-top:1px;padding-right:0px;padding-bottom:0px;padding-left:0px;"><div class="v-main__wrap"><!----> <div data-fetch-key="1"><div class="container py-2" style="position:relative;"><h1 class="text-h5 grey--text text--darken-3 my-4">181 jeux de données<button type="button" aria-label="Exporter la sélection au format CSV" title="Exporter la sélection au format CSV" class="action-icon ml-0 ml-2 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-file-table theme--light primary--text"></i></span></button> <a href="http://data.ademe.fr/catalog-api-doc" aria-label="Documentation de l'API du catalogue" title="Documentation de l'API du catalogue" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a></h1> <div class="row align-center"><div class="py-0 col-sm-6 col-md-4 col-12"><div class="v-input mb-2 v-input--hide-details v-input--dense theme--light v-text-field v-text-field--enclosed v-text-field--outlined"><div class="v-input__control"><div class="v-input__slot"><fieldset aria-hidden="true"><legend style="width:0px;"><span class="notranslate">&#8203;</span></legend></fieldset><div class="v-text-field__slot"><label for="input-74065" class="v-label theme--light" style="left:0px;right:auto;position:absolute;">Rechercher</label><input autofocus="autofocus" id="input-74065" type="text" value=""></div><div class="v-input__append-inner"><div class="v-input__icon v-input__icon--append"><button type="button" aria-label="Rechercher appended action" class="v-icon notranslate v-icon--link mdi mdi-magnify theme--light"></button></div></div></div></div></div></div> <div class="py-0 col-sm-6 col-md-4 col-12"><div class="v-input mb-2 v-input--hide-details v-input--dense theme--light v-text-field v-text-field--enclosed v-text-field--outlined v-select v-select--is-multi"><div class="v-input__control"><div role="button" aria-haspopup="listbox" aria-expanded="false" aria-owns="list-74067" class="v-input__slot"><fieldset aria-hidden="true"><legend style="width:0px;"><span class="notranslate">&#8203;</span></legend></fieldset><div class="v-select__slot"><label for="input-74067" class="v-label theme--light" style="left:0px;right:auto;position:absolute;">Filtrer par concepts</label><div class="v-select__selections"><input id="input-74067" readonly="readonly" type="text" aria-readonly="false" autocomplete="off"></div><div class="v-input__append-inner"><div></div></div><div class="v-input__append-inner"><div class="v-input__icon v-input__icon--append"><i aria-hidden="true" class="v-icon notranslate mdi mdi-menu-down theme--light"></i></div></div><input type="hidden" value=""></div><div class="v-menu"><!----></div></div></div></div></div> <!----> <div class="py-0 col-sm-6 col-md-4 col-12"><div class="v-input select-sort mb-2 v-input--hide-details v-input--is-label-active v-input--is-dirty v-input--dense theme--light v-text-field v-text-field--enclosed v-text-field--outlined v-select"><div class="v-input__control"><div role="button" aria-haspopup="listbox" aria-expanded="false" aria-owns="list-74070" class="v-input__slot"><fieldset aria-hidden="true"><legend style="width:0px;"><span class="notranslate">&#8203;</span></legend></fieldset><div class="v-select__slot"><label for="input-74070" class="v-label v-label--active theme--light" style="left:0px;right:auto;position:absolute;">Trier par</label><div class="v-select__selections"><div class="v-select__selection v-select__selection--comma">Date de création</div><input id="input-74070" readonly="readonly" type="text" aria-readonly="false" autocomplete="off"></div><div class="v-input__append-inner"><div class="v-input__icon v-input__icon--append"><i aria-hidden="true" class="v-icon notranslate mdi mdi-menu-down theme--light"></i></div></div><input type="hidden" value="createdAt"></div><div class="v-menu"><!----></div></div></div><div class="v-input__append-outer"><div class="ma-0 v-item-group theme--light v-btn-toggle v-btn-toggle--dense"><button type="button" aria-label="Décroissant" title="Décroissant" class="v-btn v-item--active v-btn--active v-btn--text theme--light v-size--default" style="height:40px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-sort-descending theme--light"></i></span></button> <button type="button" aria-label="Croissant" title="Croissant" class="v-btn v-btn--text theme--light v-size--default" style="height:40px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-sort-ascending theme--light"></i></span></button></div></div></div></div></div> <div class="row"><div class="col"><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #0c75caff;color:#0c75caff;background-color:white;"><span class="v-btn__content"><!---->
+        Bâtiment (40)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #347e77ff;color:#347e77ff;background-color:white;"><span class="v-btn__content"><!---->
+        Territoires &amp; Climat (24)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #177f8cff;color:#177f8cff;background-color:white;"><span class="v-btn__content"><!---->
+        SINOE (19)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #39803cff;color:#39803cff;background-color:white;"><span class="v-btn__content"><!---->
+        Etude / Enquête (16)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #177c89ff;color:#177c89ff;background-color:white;"><span class="v-btn__content"><!---->
+        REP (16)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #177f8cff;color:#177f8cff;background-color:white;"><span class="v-btn__content"><!---->
+        Référentiel SINOE ® (11)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #0b75cbff;color:#0b75cbff;background-color:white;"><span class="v-btn__content"><!---->
+        Rénovation (11)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #512da8ff;color:#512da8ff;background-color:white;"><span class="v-btn__content"><!---->
+        ENR (9)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #5d6bc2ff;color:#5d6bc2ff;background-color:white;"><span class="v-btn__content"><!---->
+        Economie circulaire (9)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #dd1659ff;color:#dd1659ff;background-color:white;"><span class="v-btn__content"><!---->
+        Transports - Mobilité (9)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #3f51b5ff;color:#3f51b5ff;background-color:white;"><span class="v-btn__content"><!---->
+        Adaptation (8)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #a36100ff;color:#a36100ff;background-color:white;"><span class="v-btn__content"><!---->
+        GES (8)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #1d8177ff;color:#1d8177ff;background-color:white;"><span class="v-btn__content"><!---->
+        Aménagement (7)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #0070c0ff;color:#0070c0ff;background-color:white;"><span class="v-btn__content"><!---->
+        ADEME en région (6)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #aa47bbff;color:#aa47bbff;background-color:white;"><span class="v-btn__content"><!---->
+        Aides (6)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #d43300ff;color:#d43300ff;background-color:white;"><span class="v-btn__content"><!---->
+        MODECOM (6)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #1775c8ff;color:#1775c8ff;background-color:white;"><span class="v-btn__content"><!---->
+        DPE (5)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #5d6cc0ff;color:#5d6cc0ff;background-color:white;"><span class="v-btn__content"><!---->
+        Recherche (5)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #7e1717ff;color:#7e1717ff;background-color:white;"><span class="v-btn__content"><!---->
+        Sites et sols pollués (4)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #ca4413ff;color:#ca4413ff;background-color:white;"><span class="v-btn__content"><!---->
+        Agribalyse (3)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #1a237eff;color:#1a237eff;background-color:white;"><span class="v-btn__content"><!---->
+        Consommation d’électricité (3)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #d43300ff;color:#d43300ff;background-color:white;"><span class="v-btn__content"><!---->
+        Déchets (3)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #546e7aff;color:#546e7aff;background-color:white;"><span class="v-btn__content"><!---->
+        PIA (2)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #1775c8ff;color:#1775c8ff;background-color:white;"><span class="v-btn__content"><!---->
+        RGE (2)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #ad1457ff;color:#ad1457ff;background-color:white;"><span class="v-btn__content"><!---->
+        Référentiel ADEME (2)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #0070c0ff;color:#0070c0ff;background-color:white;"><span class="v-btn__content"><!---->
+        ADEME (1)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #303f9fff;color:#303f9fff;background-color:white;"><span class="v-btn__content"><!---->
+        AUDIT (1)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #577d2aff;color:#577d2aff;background-color:white;"><span class="v-btn__content"><!---->
+        Hydrogène (1)
+      </span></button><button type="button" class="mr-3 mb-1 font-weight-bold text-none v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-3 v-size--default" style="border:2px solid #008275ff;color:#008275ff;background-color:white;"><span class="v-btn__content"><!---->
+        Productions Agricoles (1)
+      </span></button></div></div></div> <div class="container"><div class="row"><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/dv3f" aria-label="DV3F"><div class="v-card__title pb-2"><span title="DV3F" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>DV3F</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#1d8177ff;border-color:#1d8177ff;"><span class="v-chip__content"><!---->
+    Aménagement
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/dv3f/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/dv3f/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 23/12/2025
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/cartofriches" aria-label="Cartofriches"><div class="v-card__title pb-2"><span title="Cartofriches" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Cartofriches</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#7e1717ff;border-color:#7e1717ff;"><span class="v-chip__content"><!---->
+    Sites et sols pollués
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/cartofriches/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Carte générique" title="Carte générique" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-map-marker theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/cartofriches/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 22/12/2025
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/pacte-entreprise-structures" aria-label="Pacte Entreprise"><div class="v-card__title pb-2"><span title="Pacte Entreprise" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Pacte Entreprise</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#3f51b5ff;border-color:#3f51b5ff;"><span class="v-chip__content"><!---->
+    Adaptation
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/pacte-entreprise-structures/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Carte générique" title="Carte générique" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-map-marker theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/pacte-entreprise-structures/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 26/02/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/dech-compo-jdd" aria-label="Composition Déchèteries - MODECOM 2024"><div class="v-card__title pb-2"><span title="Composition Déchèteries - MODECOM 2024" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Composition Déchèteries - MODECOM 2024</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#d43300ff;border-color:#d43300ff;"><span class="v-chip__content"><!---->
+    MODECOM
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/dech-compo-jdd/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/dech-compo-jdd/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 19/01/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/omrcs-compo-jdd" aria-label="Composition OMR et CS - MODECOM 2024"><div class="v-card__title pb-2"><span title="Composition OMR et CS - MODECOM 2024" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Composition OMR et CS - MODECOM 2024</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#d43300ff;border-color:#d43300ff;"><span class="v-chip__content"><!---->
+    MODECOM
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/omrcs-compo-jdd/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/omrcs-compo-jdd/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 19/01/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/dech-reg-jdd" aria-label="Regroupements Déchèteries - MODECOM 2024"><div class="v-card__title pb-2"><span title="Regroupements Déchèteries - MODECOM 2024" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Regroupements Déchèteries - MODECOM 2024</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#d43300ff;border-color:#d43300ff;"><span class="v-chip__content"><!---->
+    MODECOM
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/dech-reg-jdd/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/dech-reg-jdd/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 19/01/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/omrcs-reg-jdd" aria-label="Regroupements OMR et CS - MODECOM 2024"><div class="v-card__title pb-2"><span title="Regroupements OMR et CS - MODECOM 2024" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Regroupements OMR et CS - MODECOM 2024</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#d43300ff;border-color:#d43300ff;"><span class="v-chip__content"><!---->
+    MODECOM
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/omrcs-reg-jdd/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/omrcs-reg-jdd/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 19/01/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/pim2" aria-label="PAC - Campagne de mesures - PIM2"><div class="v-card__title pb-2"><span title="PAC - Campagne de mesures - PIM2" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>PAC - Campagne de mesures - PIM2</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#0c75caff;border-color:#0c75caff;"><span class="v-chip__content"><!---->
+    Bâtiment
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/pim2/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/pim2/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 03/11/2025
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/operat03-ratio-conso-ajustee" aria-label="Consommations unitaires des locaux tertiaires par activité et type d'énergie"><div class="v-card__title pb-2"><span title="Consommations unitaires des locaux tertiaires par activité et type d'énergie" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Consommations unitaires des locaux tertiaires par activité et type d'énergie</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#0c75caff;border-color:#0c75caff;"><span class="v-chip__content"><!---->
+    Bâtiment
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/operat03-ratio-conso-ajustee/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/operat03-ratio-conso-ajustee/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 31/01/2026
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/pac-campagne-de-mesure-100-pacs" aria-label="PAC - Campagne de mesure 100 PACs"><div class="v-card__title pb-2"><span title="PAC - Campagne de mesure 100 PACs" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>PAC - Campagne de mesure 100 PACs</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#0c75caff;border-color:#0c75caff;"><span class="v-chip__content"><!---->
+    Bâtiment
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/pac-campagne-de-mesure-100-pacs/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/pac-campagne-de-mesure-100-pacs/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 16/10/2025
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-18-20-ans" aria-label="Mobilité des enfants - base de données enquête jeunes 18-20 ans"><div class="v-card__title pb-2"><span title="Mobilité des enfants - base de données enquête jeunes 18-20 ans" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Mobilité des enfants - base de données enquête jeunes 18-20 ans</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#dd1659ff;border-color:#dd1659ff;"><span class="v-chip__content"><!---->
+    Transports - Mobilité
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-18-20-ans/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-18-20-ans/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 02/10/2025
+        </span> <!----></div> <!----> <!----></div></div><div class="col-sm-6 col-md-4 col-12"><div class="v-card v-sheet theme--light elevation-3 also-outlined" style="min-height:260px;background-color:#FFFFFF;"><a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-parents-drom" aria-label="Mobilité des enfants - base de données enquête parents DROM"><div class="v-card__title pb-2"><span title="Mobilité des enfants - base de données enquête parents DROM" class="title font-weight-bold" style="height:53px;line-height:1.1;overflow:hidden;width:100%;display:block;"><div class=" grey--text text--darken-3" style="overflow:hidden;width:100%;padding-bottom:6px;"><span style="box-shadow:transparent 0 0;"><span>Mobilité des enfants - base de données enquête parents DROM</span></span></div></span></div> <!----></a> <div class="v-card__text py-0" style="height:170px;color:rgba(0,0,0,0.87);"><!----></div> <div class="row mx-0 mb-0 mt-1" style="min-height:28px;"><span draggable="false" class="ml-2 mt-1 font-weight-bold v-chip theme--dark v-size--small" style="background-color:#dd1659ff;border-color:#dd1659ff;"><span class="v-chip__content"><!---->
+    Transports - Mobilité
+  </span></span></div> <!----> <div class="v-card__actions pa-1"><div class="v-dialog__container"><button type="button" aria-label="Aperçu du tableau" title="Aperçu du tableau" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-eye theme--light primary--text"></i></span></button><!----></div> <a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-parents-drom/full" aria-label="Tableau plein écran" title="Tableau plein écran" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-table-large theme--light primary--text"></i></span></a> <!----> <a href="http://data.ademe.fr/datasets/enquete-mobilite-jeunes-parents-drom/api-doc" aria-label="Documentation d'API" title="Documentation d'API" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round v-btn--router theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-cog theme--light primary--text"></i></span></a> <div class="v-dialog__container"><button type="button" aria-label="Description des champs" title="Description des champs" class="action-icon ml-0 v-btn v-btn--fab v-btn--has-bg v-btn--round theme--light elevation-0 v-size--small transparent pa-0" style="width:32px;height:32px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-view-list theme--light primary--text"></i></span></button><!----></div> <div class="spacer"></div> <span class="text-caption px-1" style="line-height:1rem;">
+          Mis à jour le 02/10/2025
+        </span> <!----></div> <!----> <!----></div></div></div> <div class="row pt-5 pb-0 align-center"><div class="text-center pa-0 col"><div style="height:40px;"></div></div></div> <div class="row pt-5 pb-0 align-center"><div class="text-center pa-0 col"><button type="button" class="v-btn v-btn--text theme--light v-size--default"><span class="v-btn__content">
+          voir plus
+        </span></button></div></div></div></div> <!----></div></main> <button type="button" title="Remonter au début de la page" aria-label="Remonter au début de la page" class="transition-swing v-btn v-btn--bottom v-btn--is-elevated v-btn--fab v-btn--fixed v-btn--has-bg v-btn--right v-btn--round theme--light v-size--large primary" style="display:none;z-index:6;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-chevron-up theme--light"></i></span></button> <!----> <footer class="v-footer v-sheet theme--light main-footer pa-0 area--light mt-5"><div class="v-card v-sheet theme--light rounded-0" style="width:100%;background-color:#ffffff;border-color:#ffffff;"><div class="container"><div class="row mx-0 my-2 text-center align-center justify-center"><!----> <!----></div> <!----> <div class="row mx-0 my-2"><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../agirpourlatransition.ademe.fr/conditions-generales-dutilisation.html">Conditions d'utilisation</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../www.ademe.fr/index.html">Site institutionnel</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../www.ademe.fr/content/contacter.html">Nous contacter</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../agirpourlatransition.ademe.fr/index.html"> Agir pour la transition écologique</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="https://twitter.com/ademe">Twitter</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="privacy-policy.html">
+        Politique de confidentialité
+      </a></div></div> <!----> <!----></div> <hr role="separator" aria-orientation="horizontal" class="v-divider theme--light"> <div class="container text-center py-1"><span>©2026 — </span><strong><a href="https://koumoul.com/">Koumoul</a></strong></div></div></footer></div></div></div></div><script>window.__NUXT__=(function(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,_,$,aa,ab,ac,ad,ae,af,ag,ah,ai,aj,ak,al,am,an,ao,ap,aq,ar,as,at,au,av,aw,ax,ay,az,aA,aB,aC,aD,aE,aF,aG,aH,aI,aJ,aK,aL,aM,aN,aO,aP,aQ,aR,aS,aT,aU,aV,aW,aX,aY,aZ,a_,a$,ba,bb,bc,bd,be,bf,bg,bh,bi,bj,bk,bl,bm,bn,bo,bp,bq,br,bs,bt,bu,bv,bw){a_.assets={logo:{name:"RF & ADEME.png",hash:"fit-2e58cae358.png"},home:{name:"Open data ADEME 1.png",hash:"fit-c9484ba6c9.png"},favicon:{name:"LogoAdeme2020_FR_RVB.jpg",hash:"fit-d7749fd80a.png"},font2:{name:"Marianne-ExtraBold.woff2",lastModified:"2025-10-13T13:53:30.087Z",size:41988,type:V,hash:"f927ded015"},font1:{name:"Marianne-Regular.woff2",lastModified:"2025-10-13T13:53:19.898Z",size:41328,type:V,hash:"eb551203b0"}};a_.title="Portail open data de l'ADEME";a_.authentication="optional";a_.homeImageAlwaysVisible=g;a_.metaDescription="Portail open data de l'ADEME. Accès aux jeux de données et aux visualisations des données de l'ADEME; agence de la transition écologique.";a_.themeColor="#0D47A2";a_.buttonOptions=["alwaysUnderline","hoverUnderline"];a_.infoCardBackgroundColor="lightGrey";a_.infoCardOptions=[];a_.actionCardBackgroundColor=B;a_.actionCardOptions=["hoverElevate",t];a_.radius=s;a_.elevation=k;a_.backgroundColor=B;a_.secondaryBackgroundColor="#AAA1A1";a_.secondaryColor=a$;a_.topicsBackgroundColor="individual";a_.actionCardHorizontalOptions=[t,"flat","hoverColorTitle","hoverColorBorder"];a_.actionCardHorizontalBackgroundColor=B;a_.navLinkMode="link";a_.navLinkColor=ba;a_.tertiaryColor=a$;a_.headingsFont={source:bb,name:"font2",label:"Police 2 (Marianne-Bold.woff2)"};a_.bodyFont={source:bb,name:"font1",label:"Police 1 (Marianne-Regular.woff2)"};a_.appBarTransparency=b;a_.appBarBehavior="stick";a_.appBarColor=B;a_.appBarActiveOptions=["slider","color"];a_.appBarFluid=b;a_.appBarFontColorPrimary=g;a_.appBarAdditionalLinks=[];a_.website=bc;a_.titleColor=bd;a_.headerColor="page";a_.headerNoTitle=g;a_.useHtmlTitle=g;a_.headerLogo2="https_.html\u002F\u002Fcellule-strategie-numerique-adem.gitbook.io\u002F~gitbook\u002Fimage?url=https:%2F%2F4251515518-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F2jK8JaUieA84hk2TJR3v%252Fuploads%252FjiBdH9uzuChCqRrgYFTU%252FLogo%2520Fabrique%2520-%2520small.jpg%3Falt=media%26token=50c7bfac-218c-4947-8dec-13efab2749c3&width=768&dpr=1&quality=100&sign=4aab3d5169efc1409f0e3aa8ad197f26b472b5c5bdf2d4a28515a21abca1a87d";a_.headerHide=b;a_.footerColor="#FFFFFF";a_.footerLinks=[{type:C,href:"https:\u002F\u002Fagirpourlatransition.ademe.fr\u002Fconditions-generales-dutilisation",title:"Conditions d'utilisation"},{type:C,href:bc,title:"Site institutionnel"},{type:C,href:"https:\u002F\u002Fwww.ademe.fr\u002Fcontent\u002Fcontacter",title:"Nous contacter"},{type:C,title:" Agir pour la transition écologique",href:"https:\u002F\u002Fagirpourlatransition.ademe.fr\u002F"},{type:C,title:"Twitter",href:"https:\u002F\u002Ftwitter.com\u002Fademe"}];a_.footerImportantLinks=[];a_.footerExtraLogos=[];a_.footerLinksMode="columns";a_.footerCopyrightAsLogo=g;a_.footerSocial=b;a_.footerBackgroundImage=o;a_.footerSitemap=g;a_.footerPrivacyPolicy=b;a_.homeImageAsBanner=g;a_.description="\u003Cp\u003EÉtablissement public à caractère industriel et commercial, placé sous la tutelle conjointe des ministères en charge de la Transition écologique et solidaire et de l’Enseignement supérieur et de la Recherche, l’ADEME participe à la mise en œuvre des politiques publiques dans les domaines de l’environnement, de l’énergie et du développement durable.\u003C\u002Fp\u003E\n\u003Cp\u003EPour répondre aux obligations réglementaires (Loi pour une République numérique) mais également pour accompagner la Transition écologique, l’Agence a décidé de mettre à disposition des entreprises, des collectivités locales, des pouvoirs publics et du grand public, ses données afin de leur permettre de progresser dans leur démarche environnementale et de démultiplier les actions en faveur de la Transition écologique.\u003C\u002Fp\u003E\n\u003Cp\u003ELes données de prospective \"Transition(s) 2050\" sont accessibles sur le portail \u003Ca href=\"https:\u002F\u002Fdata-transitions2050.ademe.fr\"\u003Edata-transitions2050.ademe.fr\u003C\u002Fa\u003E\u003C\u002Fp\u003E\n";a_.showKpis=b;a_.homeDatasets={type:be,size:k,cardLayout:D};a_.homeApplications={type:be,size:k,cardLayout:D};a_.showTwitterTimeline=b;a_.kpiBackgroundColor=B;a_.kpiOptions=[t,"shaped"];a_.homeImageHidden=g;a_.homeSearchPosition=W;a_.homeTopicsPosition=W;a_.homeShowSearch=g;a_.homeShowTopics=b;a_.homeTopicsOptions=[t,bf,bg];a_.homeSearchOptions=[t,bf];a_.homeLinksOptions=[t,bg];a_.homeLinks=[];a_.homeShowLinks=g;a_.showLastNews=g;a_.homeLinksPosition=W;a_.showEvents=g;a_.homeTemplate={type:X};a_.datasetThumbnailContain=g;a_.datasetsPage={type:bh};a_.datasetsDefaultSort=K;a_.datasetsCardLayout=D;a_.datasetThumbnailApplication=g;a_.datasetMetaLayout="columnsLeftLarger";a_.datasetActionsDisplay=bi;a_.datasetsOwnerFilter={type:o};a_.datasetHideDepartment=b;a_.applicationsPage={type:bh};a_.applicationsCardLayout=D;a_.applicationsDirectNavigation=g;a_.applicationActionsDisplay=bi;a_.applicationsDefaultSort=K;a_.applicationHideDepartment=b;a_.externalReusesPage={type:o};a_.usesPage={type:o};a_.usesManagement={type:"managers"};a_.usesCardLayout=D;a_.newsPage={type:o};a_.eventsPage={type:o};a_.contactEmail="cdo@ademe.fr";a_.contactFooterColor=bd;a_.networks=["twitter","linkedin","reddit","facebook","whatsapp"];a_.personalNavigationColor=ba;a_.personalAccountPages=[];a_.personnalHidePages=[];a_.analytics={type:o};a_.updatedAt="2025-10-13T13:57:39.535Z";a_.owner={type:d,id:e,name:c};bj._id="efWMeL1ZP";bm[0]={id:ak,title:"Libellé",description:"Un libellé facilement lisible",type:a,tag:E};bm[1]={id:av,title:"Description",description:"Un petit texte descriptif (contenu markdown et HTML accepté)",type:a,tag:E};bm[2]={id:aM,title:"Image",description:"Une URL vers une image illustration du document courant",type:a,tag:E};bm[3]={id:aJ,title:"Étiquette",description:"Une petite chaîne de caractère utilisable simplement comme critère de classification des lignes",type:a,tag:E};bm[4]={id:"https:\u002F\u002Fschema.org\u002Fcolor",title:"Couleur",description:"Un code couleur spécifique à chaque ligne",type:a,tag:E};bm[5]={id:aI,title:m,description:"Une adresse écrite en une seule chaine de caractère",type:a,tag:m};bm[6]={id:"http:\u002F\u002Fwww.ontotext.com\u002Fproton\u002Fprotonext#StreetNumber",title:"Numéro de rue",description:"Un numéro de rue, qui peut contenir des mots comme bis ou ter",type:a,tag:m};bm[7]={id:aS,title:"Rue ou lieu-dit",description:"Un nom de rue ou de lieu-dit",type:a,tag:m};bm[8]={id:au,title:"Commune",description:"Nom d'une commune",type:a,tag:m};bm[9]={id:aw,title:"Code postal",description:"Code postal, sur 5 chiffre",type:a,tag:m};bm[10]={id:aR,title:"Pays",description:"Nom d'un pays",type:a,tag:m};bm[11]={id:aF,title:"Région",description:"Nom d'une région",type:a,tag:m};bm[12]={id:az,title:"Département",description:"Nom d'un département français",type:a,tag:m};bm[13]={id:"http:\u002F\u002Fwww.w3.org\u002Fns\u002Flocn#addressId",title:"Identifiant d'adresse",description:"Identifiant d'adresse dans la BAN",type:a,tag:m};bm[14]={id:ao,title:"Code commune",description:"Code INSEE de la commune, sur 5 caractères, à ne pas confondre avec le code postal.",type:a,tag:h};bm[15]={id:al,title:"Code département",description:"Code du département, sur 2 ou 3 caractères",type:a,tag:h};bm[16]={id:am,title:"Code région",description:"Code de la région, sur 2 chiffres",type:a,tag:h};bm[17]={id:aD,title:"Code EPCI",description:"Code du regroupement de communes, sur 9 chiffres",type:a,tag:h};bm[18]={id:"http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#codeIRIS",title:"Code IRIS",description:"Code d'une zone dans le découpage infracommunal IRIS",type:a,tag:h};bm[19]={id:"http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#GrandQuartier",title:"Code grand quartier",description:"Les grands quartiers sont des regroupements d'îlots urbains dans le découpage infracommunal IRIS",type:a,tag:h};bm[20]={id:"http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#codePays",title:"Code pays (COG)",description:"Code INSEE du pays sur 5 caractères (code officiel géographique)",type:a,tag:h};bm[21]={id:"http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#UniteUrbaine2020",title:"Code unité urbaine 2020",description:"Code INSEE de l'unité urbaine 2020, sur 5 caractères.",type:a,tag:h};bm[22]={id:"http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#Carreau",title:"Code de carreau de 200m",description:"Code de carreau pour les données INSEE carroyées à 200 mètres.",type:a,tag:h};bm[23]={id:"https:\u002F\u002Frnb.gouv.fr\u002F#ID-RNB",title:"ID-RNB",description:"Identifiant unique et pérenne attribué à un bâtiment dans le Référentiel National des Bâtiments.",type:a,tag:h};bm[24]={id:ar,title:"Latitude",description:"Coordonné géographique qui permet de se situer par rapport à l'équateur (projection WGS 84)",type:F,tag:n};bm[25]={id:as,title:"Longitude",description:"Coordonnée géographique qui permet de se situer par rapport au méridien de Greenwich (projection WGS 84)",type:F,tag:n};bm[26]={id:ap,title:"Latitude \u002F Longitude",description:"Paire latitude \u002F longitude, séparées par une virgule (projection WGS 84)",type:a,tag:n};bm[27]={id:"http:\u002F\u002Fdbpedia.org\u002Fontology\u002Fiso31661Code",title:"Code pays (ISO, 2 caractères)",description:"Code pays ou territoire sur 2 caractères (ISO 3166-1 alpha-2)",type:a,tag:n};bm[28]={id:"https:\u002F\u002Fwww.omg.org\u002Fspec\u002FLCC\u002FCountries\u002FCountryRepresentation\u002FAlpha3Code",title:"Code pays (ISO, 3 caractères)",description:"Code pays ou territoire sur 3 caractères (ISO 3166-1 alpha-3)",type:a,tag:n};bm[29]={id:ax,title:"SIRET",description:"Le numéro SIRET est un identifiant numérique de 14 chiffres composé du SIREN (9 chiffres) et du NIC (5 chiffres)",type:a,tag:h};bm[30]={id:aG,title:"SIREN",description:"Le numéro SIREN est un identifiant numérique d'entreprise (9 chiffres)",type:a,tag:h};bm[31]={id:aT,title:"Code APE",description:"Le code APE (activité principale exercée) permet d'identifier la branche d'activité principale de l'entreprise ou du travailleur indépendant en référence à la nomenclature des activités françaises",type:a,tag:h};bm[32]={id:"http:\u002F\u002Fid.insee.fr\u002Fconcepts\u002Fcj\u002FcjNiveauIII",title:"Catégorie juridique (niveau 3)",description:"La catégorie juridique de niveau 3, parfois appelée nature juridique est un code sur 4 caractères numériques. Elle est issue d'une nomenclature de l'état Français.",type:a,tag:h};bm[33]={id:"https:\u002F\u002Fwww.insee.fr\u002Ffr\u002Finformation\u002F3539086\u002FidBV",title:"Identifiant de bureau de vote",description:"Identifiant unique national d'un bureau de vote constitué de la concaténation du code INSEE de la commune d'un tiret bas et du code du bureau de vote. Cette information est issue du Répertoire Électoral Unique (REU).",type:a,tag:h};bm[34]={id:aH,title:"Date d'évènement",description:"Date d'un événement ponctuel sans durée définie",type:a,format:M,tag:u};bm[35]={id:aQ,title:"Code parcelle",description:"Le code de la parcelle cadastrale est le numéro unique attribué par le Service du cadastre pour identifier une parcelle cadastrale au niveau national",type:a,tag:h};bm[36]={id:aN,title:"Géométrie GeoJSON ou WKT",description:"Une géométrie (point, polygone, ligne, etc.) au format GeoJSON ou WKT.",type:a,tag:n};bm[37]={id:aA,title:"Document numérique attaché",description:"Chemin relatif vers un fichier rattaché au jeu de données ou URL vers un fichier hébergé à l'extérieur",type:a,tag:bn};bm[38]={id:ay,title:"Page Web",description:"URL d'une page Web externe",type:a,tag:bn};bm[39]={id:aL,title:"Adresse e-mail",description:"Adresse e-mail ou URI de type mailto",type:a,tag:bo};bm[40]={id:aK,title:"N° de téléphone",description:"Un numéro de téléphone",type:a,tag:bo};bm[41]={id:aB,title:"Coordonnée X",description:"Coordonnée géographique X (Easting) selon une projection à définir sur le jeu de données. Cette information sera utilisée pour calculer les attributs latitude\u002Flongitude.",type:F,tag:n};bm[42]={id:aC,title:"Coordonnée Y (projection libre)",description:"Coordonnée géographique Y (Northing) selon une projection à définir sur le jeu de données. Cette information sera utilisée pour calculer les attributs latitude\u002Flongitude.",type:F,tag:n};bm[43]={id:"http:\u002F\u002Fdata.ign.fr\u002Fdef\u002Fgeometrie#Geometry",title:"Géométrie GeoJSON ou WKT (projection libre)",description:"Une géométrie (point, polygone, ligne, etc.) au format GeoJSON ou WKT selon une projection à définir sur le jeu de données. Cette information sera utilisée pour calculer une géométrie dans la projection WGS 84.",type:a,tag:n};bm[44]={id:aP,title:"Date de début",description:bp,type:a,format:M,tag:u};bm[45]={id:aO,title:"Date de fin",description:bp,type:a,format:M,tag:u};bm[46]={id:"http:\u002F\u002Fschema.org\u002FdateCreated",title:aZ,description:"Date à laquelle a été créée la ressource",type:a,format:M,tag:u};bm[47]={id:aU,title:"Horaires d'ouverture",description:"Permet de préciser les horaires d'ouverture hebdomadaires d'un établissement.",type:a,tag:u};bm[48]={id:"https:\u002F\u002Fwww.w3.org\u002FTR\u002Fowl-time\u002F#time:year",title:"Année",description:"Permet d'organiser des données millésimées par exemple.",type:a,tag:u};bm[49]={id:"https:\u002F\u002Fschema.org\u002Fprice",title:"Prix",description:"Le prix de vente d'un bien ou d'un service.",type:F,tag:"Commerce"};bm[50]={id:"https:\u002F\u002Fsig.ville.gouv.fr\u002Fqpv",title:"Quartier prioritaire (QPV)",description:"Quartiers prioritaires de la politique de la ville (QPV) selon les termes de la loi de programmation pour la Ville et la cohésion urbaine du 21 février 2014.",type:a,tag:h};bm[51]={id:"https:\u002F\u002Fschema.org\u002FmaximumPhysicalAttendeeCapacity",title:"Capacité de participants",description:"Capacité maximale de participants à un évènement.",type:a,tag:"Évènements"};bm[52]={id:"https:\u002F\u002Fgithub.com\u002Fdata-fair\u002Flib\u002Faccount",title:"Référence à un compte",description:"Une référence à un compte de cette plateforme, le format est 'organization:idOrg:idDep' par exemple.",type:a,tag:"Plateforme"};bq[0]="organization:mMqHP1AmF";bt[0]={_id:"6798f3516715e6fed00ad18d",updated:{date:"2025-03-20T16:58:35.041Z"},navigation:{type:bu,position:bv},template:bw,title:"Info DPE",id:"dpe"};bt[1]={_id:"6717558f1adfd05460cc16b2",updated:{date:"2024-11-05T14:53:01.669Z"},navigation:{type:bu,position:bv},template:bw,title:"FAQ",id:"faq"};return {layout:X,data:[{}],fetch:{"0":{},"1":{datasets:{count:181,results:[{title:"DV3F",owner:{type:d,id:e,name:c},updatedAt:"2026-02-24T07:54:58.205Z",id:"9-hj2jho-6s1nhjhrmicr99q",slug:"dv3f",description:"\u003Cp\u003EDepuis mai 2019, les données \"Demande de Valeurs Foncières\" (DVF) sont disponibles en open-data sur le site data.gouv.fr.\u003C\u002Fp\u003E \u003Cp\u003ELa DGALN et le Cerema proposent \"DVF+ open-data\", qui permet d'accéder librement à cette même donnée sous la forme d'une base de données géolocalisée aisément exploitable pour l'observation des marchés fonciers et immobiliers.\u003C\u002Fp\u003E \u003Cp\u003ELa structuration de la donnée DVF proposée s'appuie sur le modèle de données partagé dit \"DVF+\", issu des travaux menés à l'initiative du groupe national DVF et qui existe depuis 2013. Ce modèle, développé pour faciliter les analyses, fournit notammen...\u003C\u002Fp\u003E",dataUpdatedAt:"2025-12-23T09:07:49.903Z",topics:[{title:Y,color:Z,id:_}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fdv3f",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fdv3f"},{title:"Cartofriches",owner:{type:d,id:e,name:c},updatedAt:"2026-02-11T14:00:29.165Z",id:"59gkmzgmbjypm6yjqzunjmto",slug:"cartofriches",description:"\u003Ch3\u003EDescription\u003C\u002Fh3\u003E \u003Cp\u003E\u003Cstrong\u003EContexte : le dispositif Cartofriches\u003C\u002Fstrong\u003E\u003Cbr\u003ELe besoin principal auquel souhaite répondre Cartofriches est l'aide au recensement les friches pour les qualifier et faciliter leur réutilisation.\u003C\u002Fp\u003E \u003Cp\u003EEn effet, malgré l’existence de bases nationales telles que BASIAS et BASOL et d’observatoires locaux de qualité, la connaissance des sites en friche au niveau national reste jusqu’ici partielle et diffuse du fait de la diversité des cas et de l’évolution rapide des sites. L’objectif de Cartofriches, à terme, est ainsi d’accompagner les maîtres d’ouvrage et porteurs de projets de réhabilitation par l...\u003C\u002Fp\u003E",bbox:[-62.832183837890625,-21.349595775827765,55.82176177762449,51.062335395254195],dataUpdatedAt:"2025-12-22T13:32:22.437Z",topics:[{title:$,color:aa,id:ab}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fcartofriches",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fcartofriches"},{owner:{type:d,id:e,name:c,department:ac,departmentName:ad},updatedAt:ae,title:"Pacte Entreprise",id:"7z94w592-lc0dg2b-qzs00xd",slug:"pacte-entreprise-structures",dataUpdatedAt:ae,bbox:[-61.733337035402656,-20.935458010062575,55.44813693501055,50.63656497281045],description:"\u003Cp\u003EAnnuaire des structures qui accompagnement les TPE\u002FPMEs et les associations dans la réduction des économies d’énergie.\u003C\u002Fp\u003E",topics:[{title:af,color:ag,id:ah}],extras:{applications:[{updatedAt:"2026-02-24T10:34:33.711Z",id:"FPWEG8Hzrksw8JUKP7fe0",slug:"annuaire-des-structures-de-conseil-mon-parcours-economies-denergie-liste-et-fiches"}]},public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fpacte-entreprise-structures",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fpacte-entreprise-structures"},{owner:{type:d,id:e,name:c,department:v,departmentName:p},updatedAt:"2026-01-20T12:43:55.722Z",title:"Composition Déchèteries - MODECOM 2024",dataUpdatedAt:"2026-01-19T16:38:57.251Z",id:"zpff2yync-1128en85bhg2h5",slug:"dech-compo-jdd",topics:[{title:w,color:q,id:x}],description:"\u003Cp\u003EDonnées de composition des déchets en déchèterie : pourcentage massique, tonnage et ratio en kg\u002Fhabitant\u002Fan de chaque sous-catégorie, accompagnés des demi-intervalles de confiance à 95 %.\u003C\u002Fp\u003E",public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fdech-compo-jdd",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fdech-compo-jdd"},{owner:{type:d,id:e,name:c,department:v,departmentName:p},updatedAt:"2026-01-20T12:50:39.651Z",title:"Composition OMR et CS - MODECOM 2024",dataUpdatedAt:"2026-01-19T16:32:20.718Z",id:"k58tyjolzfhdz0yenvcr55ha",slug:"omrcs-compo-jdd",topics:[{title:w,color:q,id:x}],description:"\u003Cp\u003EDonnées de composition des déchets OMR et CS : pourcentage massique, tonnage et ratio en kg\u002Fhabitant\u002Fan de chaque sous-catégorie, accompagnés des demi-intervalles de confiance à 95 %.\u003C\u002Fp\u003E",public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fomrcs-compo-jdd",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fomrcs-compo-jdd"},{owner:{type:d,id:e,name:c,department:v,departmentName:p},updatedAt:"2026-01-20T12:51:24.031Z",title:"Regroupements Déchèteries - MODECOM 2024",dataUpdatedAt:"2026-01-19T16:16:22.688Z",id:"t7yzzg294668kyca8e5f3tl3",slug:"dech-reg-jdd",description:"\u003Cp\u003ETable de correspondance entre les sous-catégories issues des déchèteries et leur rattachement à une filière REP et un gisement dans le périmètre des Déchets Ménagers Assimilés collectés par le Service Public de Gestion des Déchets (DMA SPGD).\u003C\u002Fp\u003E",topics:[{title:w,color:q,id:x}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fdech-reg-jdd",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fdech-reg-jdd"},{owner:{type:d,id:e,name:c,department:v,departmentName:p},updatedAt:"2026-01-20T12:51:07.199Z",title:"Regroupements OMR et CS - MODECOM 2024",dataUpdatedAt:"2026-01-19T16:08:08.923Z",id:"fs1c4-u1wxjya4chrfvs94r9",slug:"omrcs-reg-jdd",description:"\u003Cp\u003ETable de correspondance entre les sous-catégories OMR et CS et leur rattachement à un type de déchet, une filière REP, et un gisement dans le périmètre des Déchets Ménagers Assimilés collectés par le Service Public de Gestion des Déchets (DMA SPGD).\u003C\u002Fp\u003E",topics:[{title:w,color:q,id:x}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fomrcs-reg-jdd",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fomrcs-reg-jdd"},{title:"PAC - Campagne de mesures - PIM2",owner:{type:d,id:e,name:c},updatedAt:"2025-12-18T11:05:50.661Z",id:"276s4sooqdfhnfkk8192q2ae",slug:"pim2",dataUpdatedAt:"2025-11-03T10:18:21.987Z",topics:[{title:G,color:H,id:I}],description:"\u003Cp\u003ELe projet \u003Cstrong\u003EPerf in Mind 2\u003C\u002Fstrong\u003E (2022-2025) a analysé la performance réelle des rénovations énergétiques en maisons individuelles,\u003C\u002Fp\u003E \u003Cp\u003ELe projet \u003Cstrong\u003EPerf in Mind 2\u003C\u002Fstrong\u003E confirme l'efficacité des \u003Cstrong\u003Erénovations BBC (Basse Consommation) réalisées en une seule fois\u003C\u002Fstrong\u003E. Ces projets atteignent systématiquement les classes A ou B du DPE et les objectifs de consommation. En revanche, les rénovations moins ambitieuses comme le \"BBC par étapes\" ou les \"Coups de Pouce\" présentent des \u003Cstrong\u003Erisques de non-atteinte de la performance\u003C\u002Fstrong\u003E. Cela est souvent dû à des travaux incomplets, notamment l'absence de ventilation, et à des défauts d'exé...\u003C\u002Fp\u003E",extras:{applications:[]},public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fpim2",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fpim2"},{owner:{type:d,id:e,name:c,department:N,departmentName:O},updatedAt:ai,title:"Consommations unitaires des locaux tertiaires par activité et type d'énergie",id:"a12uafcliudxakuwb3ktfzc0",slug:"operat03-ratio-conso-ajustee",dataUpdatedAt:ai,description:"\u003Cp\u003ELes déclarations de consommations sont \u003Cstrong\u003Eunitaires\u003C\u002Fstrong\u003E. Chaque ligne correspond à une déclaration de consommation par année. Les déclarations sont anonymisées et sans indication géographique ni de surface afin de respecter le secret des affaires. Pour chaque ligne, les ratios de consommations bruts et ajustés du climat sont restitués avec le partage des consommations, la répartition des consommations par type d'énergie (sur la base du ratio brut), l’activité et la sous-catégorie d’activité majoritaire déclarée ainsi que sur le cas d'assujettissement du local tertiaire faisant l'objet de la déclarati...\u003C\u002Fp\u003E",topics:[{title:G,color:H,id:I}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Foperat03-ratio-conso-ajustee",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Foperat03-ratio-conso-ajustee"},{title:"PAC - Campagne de mesure 100 PACs",owner:{type:d,id:e,name:c,department:N,departmentName:O},updatedAt:"2026-02-17T08:52:47.425Z",id:"-p3qp8b8xestyz3f35ns-j1h",slug:"pac-campagne-de-mesure-100-pacs",dataUpdatedAt:"2025-10-16T08:51:27.352Z",topics:[{title:G,color:H,id:I}],description:"\u003Cp\u003ELes pompes à chaleur, bien que déjà largement déployées, sont des machines plus complexes que les moyens de chauffage classique et leur niveau de performance en condition d’usage réel fait régulièrement l’objet d’interrogations.\u003C\u002Fp\u003E \u003Cp\u003EAfin d’évaluer l’utilisation ainsi que les aspects environnementaux et économiques des pompes à chaleur, l’ADEME a conduit, \u003Cstrong\u003Eune campagne de mesure sur 90 pompes à chaleur air\u002Feau et 10 pompes à chaleur géothermiques (eau\u002Feau ou sol\u002Feau\u003C\u002Fstrong\u003E) installées récemment dans des maisons individuelles en remplacement de chaudière gaz ou fioul et instrumentées pendant une année compl...\u003C\u002Fp\u003E",public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fpac-campagne-de-mesure-100-pacs",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fpac-campagne-de-mesure-100-pacs"},{title:"Mobilité des enfants - base de données enquête jeunes 18-20 ans",owner:{type:d,id:e,name:c,department:P,departmentName:Q},updatedAt:"2025-10-10T06:45:26.876Z",id:"835ipaubkkndwtsqmofcw2uf",slug:"enquete-mobilite-jeunes-18-20-ans",dataUpdatedAt:"2025-10-02T12:15:52.645Z",description:aj,topics:[{title:R,color:S,id:T}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fenquete-mobilite-jeunes-18-20-ans",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fenquete-mobilite-jeunes-18-20-ans"},{title:"Mobilité des enfants - base de données enquête parents DROM",owner:{type:d,id:e,name:c,department:P,departmentName:Q},updatedAt:"2025-10-10T06:46:16.853Z",id:"pgoth5gkcdey9dir4b8s-ete",slug:"enquete-mobilite-jeunes-parents-drom",dataUpdatedAt:"2025-10-02T11:56:14.288Z",description:aj,topics:[{title:R,color:S,id:T}],public:b,visibility:j,href:"https:\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fenquete-mobilite-jeunes-parents-drom",page:"https:\u002F\u002Fdata.ademe.fr\u002Fdatasets\u002Fenquete-mobilite-jeunes-parents-drom"}],facets:{concepts:[{count:67,value:ak},{count:49,value:al},{count:45,value:am},{count:an,value:ao},{count:32,value:ap},{count:aq,value:ar},{count:aq,value:as},{count:at,value:au},{count:J,value:av},{count:y,value:aw},{count:y,value:ax},{count:y,value:ay},{count:z,value:az},{count:z,value:aA},{count:A,value:aB},{count:A,value:aC},{count:A,value:aD},{count:aE,value:aF},{count:r,value:aG},{count:r,value:aH},{count:r,value:aI},{count:s,value:aJ},{count:s,value:aK},{count:k,value:"Numero_DPE"},{count:k,value:"annee"},{count:k,value:"code-agb"},{count:k,value:aL},{count:l,value:"Acteur_SINOE"},{count:l,value:aM},{count:l,value:aN},{count:l,value:"https:\u002F\u002Fschema.org\u002FProductModel"},{count:l,value:aO},{count:l,value:aP},{count:f,value:"code-qualification"},{count:f,value:"filiere"},{count:f,value:aQ},{count:f,value:aR},{count:f,value:aS},{count:f,value:aT},{count:f,value:aU},{count:f,value:"macro-secteur"},{count:f,value:"numero-audit"}],topics:[{count:40,value:{title:G,color:H,id:I}},{count:24,value:{title:"Territoires & Climat",color:"#80CBC4FF",id:"kPzR03XzG4"}},{count:at,value:{title:p,color:aV,id:"iK9Uyx3yp7"}},{count:J,value:{title:"Etude \u002F Enquête",color:"#81C784FF",id:"Nt9WDs1SH"}},{count:J,value:{title:"REP",color:"#B2EBF2FF",id:"k_TG4v_rIZ"}},{count:aW,value:{title:"Référentiel SINOE ®",color:aV,id:"M8YYNg0AyoJT3dEIQuPb2"}},{count:aW,value:{title:"Rénovation",color:"#42A5F5FF",id:"8Q7VPSE5Dc"}},{count:z,value:{title:"ENR",color:"#512DA8FF",id:"fyN59pe8blJ2p8pvU50Hl"}},{count:z,value:{title:"Economie circulaire",color:"#C5CAE9FF",id:"s9PQsAJkp"}},{count:z,value:{title:R,color:S,id:T}},{count:A,value:{title:af,color:ag,id:ah}},{count:A,value:{title:"GES",color:"#FFB74DFF",id:"k96eEGJEWY"}},{count:aE,value:{title:Y,color:Z,id:_}},{count:r,value:{title:"ADEME en région",color:aX,id:"qvFAjAgfM"}},{count:r,value:{title:"Aides",color:"#E1BEE7FF",id:"QsDgq2v3mV"}},{count:r,value:{title:w,color:q,id:x}},{count:U,value:{title:"DPE",color:aY,id:"BR8GjsXga"}},{count:U,value:{title:"Recherche",color:"#9FA8DAFF",id:"dGCSMjLx2c"}},{count:s,value:{title:$,color:aa,id:ab}},{count:k,value:{title:"Agribalyse",color:"#EB5A25FF",id:"TQJGtxm2_"}},{count:k,value:{title:"Consommation d’électricité",color:"#1A237EFF",id:"FCAH9y1zGFufthoM1uR1i"}},{count:k,value:{title:"Déchets",color:q,id:"nfLec_-OEAmE-v6rjdjfK"}},{count:l,value:{title:"PIA",color:"#546E7AFF",id:"sBOQNoIyJ-"}},{count:l,value:{title:"RGE",color:aY,id:"-SH47b_hSjPtVXYtd19EM"}},{count:l,value:{title:"Référentiel ADEME",color:"#AD1457FF",id:"D8SrAXGTOAGugiPEbPggx"}},{count:f,value:{title:c,color:aX,id:"eV2C76szct"}},{count:f,value:{title:"AUDIT",color:"#303F9FFF",id:"geiyEE0fRYfNOzWih223P"}},{count:f,value:{title:"Hydrogène",color:"#8BC34AFF",id:"Iiyy_fvwjxDnhG9hu3ZVF"}},{count:f,value:{title:"Productions Agricoles",color:"#009688FF",id:"6Pekzejab6ooGHz2RYylw"}}],owner:[{count:95,value:{type:d,id:e,name:c,role:i}},{count:an,value:{type:d,id:e,name:c,department:v,departmentName:p}},{count:J,value:{type:d,id:e,name:c,department:N,departmentName:O}},{count:15,value:{type:d,id:e,name:c,department:"dsrep",departmentName:"DSREP"}},{count:U,value:{type:d,id:e,name:c,department:P,departmentName:Q}},{count:s,value:{type:d,id:e,name:c,department:"DATAGIR",departmentName:"Incubateur ADEME"}},{count:s,value:{type:d,id:e,name:c,department:"direction-economie-circulaire",departmentName:"Direction Economie Circulaire"}},{count:l,value:{type:d,id:e,name:c,department:"deti",departmentName:"DETI"}},{count:f,value:{type:d,id:e,name:c,department:"daat",departmentName:"DAAT"}},{count:f,value:{type:d,id:e,name:c,department:"direction-bioeconomie-energies-renouvelables",departmentName:"Direction Bioéconomie Energies Renouvelables"}},{count:f,value:{type:d,id:e,name:c,department:ac,departmentName:ad}},{count:f,value:{type:d,id:e,name:c,department:"qfdmo",departmentName:"QFDMO"}},{count:f,value:{type:d,id:e,name:c,department:"reseau-h2",departmentName:"Réseau H2"}}]}},size:y,page:f,search:V,loading:g,sort:K,order:0,filters:{concepts:[],topics:[],id:[],owner:[]},sorts:[{text:aZ,value:K},{text:"Date de mise à jour",value:"dataUpdatedAt"},{text:"Ordre alphabétique",value:"title"}],downloading:g,lastParams:{sort:"createdAt:-1",size:y,page:f,select:"id,slug,title,description,dataUpdatedAt,updatedAt,extras,bbox,topics,image,isMetaOnly,-userPermissions",facets:"concepts,topics,owner",owner:"organization:g1pKfMqaE",publicationSites:"data-fair-portals:efWMeL1ZP",html:b,truncate:600,visibility:j},isMobileOnly:g}},error:i,state:{config:a_,portal:bj,draft:g,initialQuery:bk,textDark:"#212121",breadcrumbs:i,publicUrl:L,publicBaseUrl:L,mainPublicUrl:bl,html:b,inPortal:b,concepts:bm,userPartners:i,whiteLabelOwners:bq,childBreadcrumbsRouteName:i,childBreadcrumbItems:i,processingsBasePath:br,notifyBasePath:bs,pageImages:{},navigation:{pages:bt,datasetsList:i,applicationsList:i,usesList:i,publicUrl:L,publicBaseUrl:L,mainPublicUrl:bl,processingsBasePath:br,notifyBasePath:bs,initialQuery:bk,draft:g,portal:bj,html:b,inPortal:b,config:a_,whiteLabelOwners:bq,concepts:bm},style:{},session:{user:i,initialized:b,directoryUrl:"https:\u002F\u002Fdata.ademe.fr\u002Fsimple-directory",logoutRedirectUrl:i,cookieName:"id_token",interval:10000,sameSite:i,activeAccountDetails:i,reloadAfterAccountChange:b},i18n:{routeParams:{}},pages:bt},serverRendered:b,routePath:"\u002Fdatasets",config:{_app:{basePath:"\u002F",assetsPath:"\u002F_nuxt\u002F",cdnURL:i}}}}("string",true,"ADEME","organization","g1pKfMqaE",1,false,"Référentiels administratifs français",null,"public",3,2,"Adresse","Géographie","none","SINOE","#FF5722FF",6,4,"outlined","Calendrier","sinoe","MODECOM","reyruouOu4giEucQfefgh",12,9,8,"white","external","dense","Présentation","number","Bâtiment","#64B5F6FF","fJZXrdcRGP",16,"createdAt","https_.html\u002F\u002Fdata.ademe.fr","date-time","departement-batiment","Département Bâtiment","departement-stm","Département STM","Transports - Mobilité","#E91E63FF","eaiKHG_iw",5,"","belowKpi","default","Aménagement","#26A69AFF","ELKdDQUC7","Sites et sols pollués","#7E1717FF","mjxlcbCIx","pacte-entreprises","PACTE Entreprises","2026-02-26T07:30:06.948Z","Adaptation","#3F51B5FF","2t1Cs5dpUmklGH5jL4GMe","2026-01-31T21:15:36.236Z","\u003Cp\u003ECette étude s'appuie sur un état des lieux des données existantes et récentes sur la mobilité des enfants en France et sur une enquête quantitative par questionnaire. \u003C\u002Fp\u003E \u003Cp\u003E5 000 parents en France hexagonale et 500 parents dans les DROM (La Réunion, Guadeloupe, Martinique, Guyane) ont été interrogés par le biais d’un questionnaire, autoadministré en ligne dans l’Hexagone, et administré en face à face par des enquêteurs dans les DROM, au printemps 2025. Cela a permis de collecter des données précises et représentatives de la population des parents, avec des échantillons de plus de 7 200 enfants dans...\u003C\u002Fp\u003E","http://data.ademe.fr/http:\u002F\u002Fwww.w3.org\u002F2000\u002F01\u002Frdf-schema#label","http://data.ademe.fr/http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#codeDepartement","http://data.ademe.fr/http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#codeRegion",35,"http://data.ademe.fr/http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#codeCommune","http://data.ademe.fr/http:\u002F\u002Fwww.w3.org\u002F2003\u002F01\u002Fgeo\u002Fwgs84_pos#lat_long",29,"http://data.ademe.fr/http:\u002F\u002Fschema.org\u002Flatitude","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002Flongitude",19,"http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FCity","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002Fdescription","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FpostalCode","http://data.ademe.fr/http:\u002F\u002Fwww.datatourisme.fr\u002Fontology\u002Fcore\u002F1.0\u002F#siret","https_.html\u002F\u002Fschema.org\u002FWebPage","http://data.ademe.fr/http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#Departement","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FDigitalDocument","http://data.ademe.fr/http:\u002F\u002Fdata.ign.fr\u002Fdef\u002Fgeometrie#coordX","http://data.ademe.fr/http:\u002F\u002Fdata.ign.fr\u002Fdef\u002Fgeometrie#coordY","http://data.ademe.fr/http:\u002F\u002Frdf.insee.fr\u002Fdef\u002Fgeo#EtablissementPublicDeCooperationIntercommunale",7,"https_.html\u002F\u002Fschema.org\u002FaddressRegion","http://data.ademe.fr/http:\u002F\u002Fdbpedia.org\u002Fontology\u002Fsiren","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FDate","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002Faddress","https_.html\u002F\u002Fschema.org\u002FDefinedTermSet","https_.html\u002F\u002Fwww.w3.org\u002F2006\u002Fvcard\u002Fns#tel","https_.html\u002F\u002Fwww.w3.org\u002F2006\u002Fvcard\u002Fns#email","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002Fimage","https_.html\u002F\u002Fpurl.org\u002Fgeojson\u002Fvocab#geometry","https_.html\u002F\u002Fschema.org\u002FendDate","https_.html\u002F\u002Fschema.org\u002FstartDate","http://data.ademe.fr/http:\u002F\u002Fdbpedia.org\u002Fontology\u002FcodeLandRegistry","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FaddressCountry","http://data.ademe.fr/http:\u002F\u002Fschema.org\u002FstreetAddress","http://data.ademe.fr/http:\u002F\u002Fwww.datatourisme.fr\u002Fontology\u002Fcore\u002F1.0#apeNaf","https_.html\u002F\u002Fschema.org\u002FopeningHours","#80DEEAFF",11,"#0070C0FF","#1E88E5FF","Date de création",{},"#1E88E5","primary","assets","https_.html\u002F\u002Fwww.ademe.fr\u002F","grey","lasts","rounded","elevate","infiniteScroll","icon",{},{},"https_.html\u002F\u002Fkoumoul.com\u002Fdata-fair-portals",Array(53),"Liens","Informations de contact","Permet de décrire un évènement daté avec un début et une fin",Array(1),"\u002Fprocessings","\u002Fevents",Array(2),"direct",10,"blank"));</script><script src="_nuxt/dfff57f4-5f684ed.js" defer></script><script src="_nuxt/dfff57f4-cd1be1c.js" defer></script><script src="_nuxt/1a9b5bc.js" defer></script><script src="_nuxt/2a67dbe.js" defer></script><script src="_nuxt/0601ae9.js" defer></script><script src="_nuxt/513efd3.js" defer></script><script src="http://data.ademe.fr/_nuxt/dfff57f4-e804477.js" defer></script><script src="_nuxt/3bd87d5.js" defer></script><script src="_nuxt/0515138.js" defer></script><script src="_nuxt/dfff57f4-1ff6dc0.js" defer></script>
+  </body>
+
+<!-- Mirrored from data.ademe.fr/datasets by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:07 GMT -->
+</html>

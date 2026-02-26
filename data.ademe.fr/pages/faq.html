@@ -1,0 +1,1093 @@
+<!doctype html>
+<html data-n-head-ssr lang="fr" data-n-head="%7B%22lang%22:%7B%22ssr%22:%22fr%22%7D%7D">
+  
+<!-- Mirrored from data.ademe.fr/pages/faq by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:07 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head >
+    <meta data-n-head="ssr" charset="utf-8"><meta data-n-head="ssr" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, minimal-ui"><meta data-n-head="ssr" name="twitter:card" content="summary"><meta data-n-head="ssr" data-hid="og:title" property="og:title" content="Portail open data de l&#x27;ADEME"><meta data-n-head="ssr" property="og:locale" content="fr_FR"><meta data-n-head="ssr" data-hid="og:image" property="og:image" content="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/home?draft=false&amp;hash=fit-c9484ba6c9.png"><meta data-n-head="ssr" data-hid="og:image:width" property="og:image:width" content="567"><meta data-n-head="ssr" data-hid="og:image:height" property="og:image:height" content="383"><title>FAQ</title><base ><link data-n-head="ssr" rel="canonical" href="faq.html"><link data-n-head="ssr" rel="icon" type="image/x-icon" href="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/favicon?draft=false&amp;hash=fit-d7749fd80a.png"><style data-n-head="ssr" vmid="config-style" type="text/css">
+html {
+  overflow-y: scroll !important;
+}
+
+.v-application#app.theme--light#app {
+  background: #FFFFFF;
+}
+
+.v-btn.primary.theme--light.v-btn--has-bg {
+  background: linear-gradient(90deg, #0d47a2 0%, #093273 100%);
+}
+
+/* TODO: the next 3 rules should be deprecated and replaced by explicit coloring of buttons in components (as done in nav-link component) */
+.v-application#app.theme--light .v-btn.primary.v-btn--has-bg {
+  border: 1px solid #093273 !important;
+}
+.v-btn.secondary.theme--light.v-btn--has-bg {
+  background-color: #1775c8 !important;
+}
+.v-btn.tertiary.theme--light.v-btn--has-bg {
+  background-color: #1775c8 !important;
+}
+
+/* Apply fonts */
+@font-face {
+    font-family: 'font1';
+    src: url('https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/font1?draft=false&amp;hash=eb551203b0') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'font2';
+    src: url('https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/font2?draft=false&amp;hash=f927ded015') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+    .v-application#app {
+    font-family: "font1" !important;
+    }
+    .v-application#app .text-subtitle-1, .v-application#app .text-subtitle-2, .v-application#app .text-body-1, .v-application#app .text-button, .v-application#app .text-caption, .v-application#app .text-overline  {
+    font-family: "font1" !important;
+    }
+    .v-application#app .text-h1, .v-application#app .text-h2, .v-application#app .text-h3, .v-application#app .text-h4, .v-application#app .text-h5, .v-application#app .text-h6 {
+    font-family: "font2" !important;
+    }
+
+    /* older typography classes */
+    .v-application#app .subheading, .v-application#app .body-2, .v-application#app .body-1, .v-application#app .button, .v-application#app .caption, .v-application#app .overline {
+    font-family: "font1" !important;
+    }
+    .v-application#app .display-4, .v-application#app .display-3, .v-application#app .display-2, .v-application#app .display-1, .v-application#app .headline, .v-application#app .title {
+    font-family: "font2" !important;
+    }
+      
+
+      .v-application#app a {
+        text-decoration: none;
+      }
+
+        p>a:not(.v-btn),
+        .underline-link {
+          display: inline-block;
+          position: relative;
+        }
+        p>a:not(.v-btn):after,
+        .underline-link:after {
+          content: '';
+          position: absolute;
+          width: 45px;
+          transform: scaleX(0);
+          height: 3px;
+          bottom: 0;
+          left: 0;
+          background-color: #0d47a2;
+          transform-origin: bottom left;
+          transition: transform 0.25s ease-out;
+        }
+        .page-element a:hover:after,
+        p>a:hover:after,
+        .underline-link:hover:after,
+        .underline-link-hover:after {
+          transform: scaleX(1);
+          transform-origin: bottom left;
+          background-color: #093273;
+        }
+        .underline-link.underline-link-partial:after {
+          transform: scaleX(1);
+        }
+        .underline-link.underline-link-partial:hover:after,
+        .underline-link-hover.underline-link-partial:after {
+          transform: scaleX(2);
+        }
+        
+
+/* some police tuning */
+.v-application#app a:not(.v-tab):not(.v-list-item):not(.v-card--link) {
+  color: #0d47a2;
+}
+.v-application#app a:not(.v-tab):not(.v-list-item):not(.v-card--link):hover {
+  color: #093273;
+}
+.v-application#app .area--dark a,
+.v-application#app .area--dark a:not(.v-tab):not(.v-list-item):not(.v-card--link),
+.v-application#app .area--dark a:not(.v-tab):not(.v-list-item):not(.v-card--link):hover,
+.v-application#app .area--dark h3,
+.v-application#app .area--dark span {
+  color: white;
+}
+.v-application#app .v-btn:not(.v-btn--outlined).primary,
+.v-application#app .v-btn:not(.v-btn--outlined).secondary,
+.v-application#app .v-btn:not(.v-btn--outlined).accent,
+.v-application#app .v-btn:not(.v-btn--outlined).success,
+.v-application#app .v-btn:not(.v-btn--outlined).error,
+.v-application#app .v-btn:not(.v-btn--outlined).warning,
+.v-application#app .v-btn:not(.v-btn--outlined).info {
+  color: white;
+}
+.v-application#app .theme--dark.v-list a {
+  color: white;
+}
+.v-application#app .area--light a:not(.v-tab):not(.v-list-item),
+.v-application#app .area--light h3,
+.v-application#app .area--light span,
+.v-application#app .area--light .v-tabs-bar.primary .v-tab--active {
+  color: #0d47a2!important;
+}
+.v-application#app .primary--text {
+  color: #0d47a2!important;
+}
+.v-application#app .primary-darker--text {
+  color: #093273!important;
+}
+.v-application#app .secondary--text {
+  color: #1775c8!important;
+}
+.v-application#app .tertiary--text {
+  color: #1775c8!important;
+}
+
+/* style of the main app bar */
+
+        .theme--light.v-app-bar.main-app-bar.v-toolbar.v-sheet {
+          background: rgba(255, 255, 255, 0.9);
+        }
+        
+
+/* style of the personal and partner navigation bars */
+
+      .v-application#app.theme--light.personal-space .navigation-left {
+        border-right: 1px solid #093273 !important;
+        background: linear-gradient(90deg, #093273 0%, #2660bb 100%);
+      }
+      
+
+      .v-application#app.theme--light.partner-space .navigation-left {
+        border-right: 1px solid #093273 !important;
+        background: linear-gradient(90deg, #093273 0%, #2660bb 100%);
+      }
+      
+
+/* default radius */
+.v-application#app .v-sheet.v-card,
+.v-application#app .v-text-field--outlined:not(.v-text-field--rounded),
+.v-application#app .v-text-field--solo:not(.v-text-field--rounded),
+.v-application#app .v-btn:not(.v-btn--rounded):not(.v-btn--text):not(.v-btn--fab):not(.v-btn--icon) {
+  border-radius: 4px;
+}
+.v-application#app .v-chip.v-chip--label {
+  border-radius: 4px !important;
+}
+.v-application#app .v-btn-toggle > .v-btn.v-btn:first-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.v-application#app .v-btn-toggle > .v-btn.v-btn:last-child {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.v-application#app .v-menu__content {
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+.v-application#app .v-sheet.v-card.v-sheet--shaped {
+  border-top-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+.v-application#app .theme--light.v-sheet.primary-outlined {
+  border: 2px solid #0d47a2;
+}
+
+/* used to display descriptions in cards with bottom gradient */
+
+      .card-gradient-desc170 {
+        position: relative;
+      }
+      .card-gradient-desc170:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:170px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 76%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc130 {
+        position: relative;
+      }
+      .card-gradient-desc130:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:130px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 69%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc90 {
+        position: relative;
+      }
+      .card-gradient-desc90:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:90px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 56%, #FFFFFF);
+      }
+      
+
+      .card-gradient-desc70 {
+        position: relative;
+      }
+      .card-gradient-desc70:before {
+        content:'';
+        position:absolute;
+        width:100%;
+        height:70px;
+        left:0;
+        top:0;
+        background:linear-gradient(transparent 0, transparent 43%, #FAFAFA);
+      }
+      
+
+/* footer style */
+
+
+/* home page style */
+#app .nav-home-search input::placeholder {
+  color: #0d47a2;
+  font-weight: bold;
+}
+#app .nav-home-search .v-input__icon--append button {
+  color: #0d47a2;
+}
+        </style><style data-n-head="vuetify" type="text/css" id="vuetify-theme-stylesheet" nonce="undefined">.v-application a { color: #0d47a2; }
+.v-application .primary {
+  background-color: #0d47a2 !important;
+  border-color: #0d47a2 !important;
+}
+.v-application .primary--text {
+  color: #0d47a2 !important;
+  caret-color: #0d47a2 !important;
+}
+.v-application .primary.lighten-5 {
+  background-color: #b3c6ff !important;
+  border-color: #b3c6ff !important;
+}
+.v-application .primary--text.text--lighten-5 {
+  color: #b3c6ff !important;
+  caret-color: #b3c6ff !important;
+}
+.v-application .primary.lighten-4 {
+  background-color: #96abff !important;
+  border-color: #96abff !important;
+}
+.v-application .primary--text.text--lighten-4 {
+  color: #96abff !important;
+  caret-color: #96abff !important;
+}
+.v-application .primary.lighten-3 {
+  background-color: #7890f6 !important;
+  border-color: #7890f6 !important;
+}
+.v-application .primary--text.text--lighten-3 {
+  color: #7890f6 !important;
+  caret-color: #7890f6 !important;
+}
+.v-application .primary.lighten-2 {
+  background-color: #5b77da !important;
+  border-color: #5b77da !important;
+}
+.v-application .primary--text.text--lighten-2 {
+  color: #5b77da !important;
+  caret-color: #5b77da !important;
+}
+.v-application .primary.lighten-1 {
+  background-color: #3b5ebd !important;
+  border-color: #3b5ebd !important;
+}
+.v-application .primary--text.text--lighten-1 {
+  color: #3b5ebd !important;
+  caret-color: #3b5ebd !important;
+}
+.v-application .primary.darken-1 {
+  background-color: #003187 !important;
+  border-color: #003187 !important;
+}
+.v-application .primary--text.text--darken-1 {
+  color: #003187 !important;
+  caret-color: #003187 !important;
+}
+.v-application .primary.darken-2 {
+  background-color: #001d6d !important;
+  border-color: #001d6d !important;
+}
+.v-application .primary--text.text--darken-2 {
+  color: #001d6d !important;
+  caret-color: #001d6d !important;
+}
+.v-application .primary.darken-3 {
+  background-color: #000454 !important;
+  border-color: #000454 !important;
+}
+.v-application .primary--text.text--darken-3 {
+  color: #000454 !important;
+  caret-color: #000454 !important;
+}
+.v-application .primary.darken-4 {
+  background-color: #00003d !important;
+  border-color: #00003d !important;
+}
+.v-application .primary--text.text--darken-4 {
+  color: #00003d !important;
+  caret-color: #00003d !important;
+}
+.v-application .secondary {
+  background-color: #1e88e5 !important;
+  border-color: #1e88e5 !important;
+}
+.v-application .secondary--text {
+  color: #1e88e5 !important;
+  caret-color: #1e88e5 !important;
+}
+.v-application .secondary.lighten-5 {
+  background-color: #cfffff !important;
+  border-color: #cfffff !important;
+}
+.v-application .secondary--text.text--lighten-5 {
+  color: #cfffff !important;
+  caret-color: #cfffff !important;
+}
+.v-application .secondary.lighten-4 {
+  background-color: #b0f5ff !important;
+  border-color: #b0f5ff !important;
+}
+.v-application .secondary--text.text--lighten-4 {
+  color: #b0f5ff !important;
+  caret-color: #b0f5ff !important;
+}
+.v-application .secondary.lighten-3 {
+  background-color: #91d8ff !important;
+  border-color: #91d8ff !important;
+}
+.v-application .secondary--text.text--lighten-3 {
+  color: #91d8ff !important;
+  caret-color: #91d8ff !important;
+}
+.v-application .secondary.lighten-2 {
+  background-color: #70bdff !important;
+  border-color: #70bdff !important;
+}
+.v-application .secondary--text.text--lighten-2 {
+  color: #70bdff !important;
+  caret-color: #70bdff !important;
+}
+.v-application .secondary.lighten-1 {
+  background-color: #4da2ff !important;
+  border-color: #4da2ff !important;
+}
+.v-application .secondary--text.text--lighten-1 {
+  color: #4da2ff !important;
+  caret-color: #4da2ff !important;
+}
+.v-application .secondary.darken-1 {
+  background-color: #006fc9 !important;
+  border-color: #006fc9 !important;
+}
+.v-application .secondary--text.text--darken-1 {
+  color: #006fc9 !important;
+  caret-color: #006fc9 !important;
+}
+.v-application .secondary.darken-2 {
+  background-color: #0057ad !important;
+  border-color: #0057ad !important;
+}
+.v-application .secondary--text.text--darken-2 {
+  color: #0057ad !important;
+  caret-color: #0057ad !important;
+}
+.v-application .secondary.darken-3 {
+  background-color: #004092 !important;
+  border-color: #004092 !important;
+}
+.v-application .secondary--text.text--darken-3 {
+  color: #004092 !important;
+  caret-color: #004092 !important;
+}
+.v-application .secondary.darken-4 {
+  background-color: #002b78 !important;
+  border-color: #002b78 !important;
+}
+.v-application .secondary--text.text--darken-4 {
+  color: #002b78 !important;
+  caret-color: #002b78 !important;
+}
+.v-application .accent {
+  background-color: #ff9800 !important;
+  border-color: #ff9800 !important;
+}
+.v-application .accent--text {
+  color: #ff9800 !important;
+  caret-color: #ff9800 !important;
+}
+.v-application .accent.lighten-5 {
+  background-color: #ffffa2 !important;
+  border-color: #ffffa2 !important;
+}
+.v-application .accent--text.text--lighten-5 {
+  color: #ffffa2 !important;
+  caret-color: #ffffa2 !important;
+}
+.v-application .accent.lighten-4 {
+  background-color: #ffff85 !important;
+  border-color: #ffff85 !important;
+}
+.v-application .accent--text.text--lighten-4 {
+  color: #ffff85 !important;
+  caret-color: #ffff85 !important;
+}
+.v-application .accent.lighten-3 {
+  background-color: #ffeb69 !important;
+  border-color: #ffeb69 !important;
+}
+.v-application .accent--text.text--lighten-3 {
+  color: #ffeb69 !important;
+  caret-color: #ffeb69 !important;
+}
+.v-application .accent.lighten-2 {
+  background-color: #ffcf4d !important;
+  border-color: #ffcf4d !important;
+}
+.v-application .accent--text.text--lighten-2 {
+  color: #ffcf4d !important;
+  caret-color: #ffcf4d !important;
+}
+.v-application .accent.lighten-1 {
+  background-color: #ffb32f !important;
+  border-color: #ffb32f !important;
+}
+.v-application .accent--text.text--lighten-1 {
+  color: #ffb32f !important;
+  caret-color: #ffb32f !important;
+}
+.v-application .accent.darken-1 {
+  background-color: #df7e00 !important;
+  border-color: #df7e00 !important;
+}
+.v-application .accent--text.text--darken-1 {
+  color: #df7e00 !important;
+  caret-color: #df7e00 !important;
+}
+.v-application .accent.darken-2 {
+  background-color: #bf6400 !important;
+  border-color: #bf6400 !important;
+}
+.v-application .accent--text.text--darken-2 {
+  color: #bf6400 !important;
+  caret-color: #bf6400 !important;
+}
+.v-application .accent.darken-3 {
+  background-color: #a14c00 !important;
+  border-color: #a14c00 !important;
+}
+.v-application .accent--text.text--darken-3 {
+  color: #a14c00 !important;
+  caret-color: #a14c00 !important;
+}
+.v-application .accent.darken-4 {
+  background-color: #843300 !important;
+  border-color: #843300 !important;
+}
+.v-application .accent--text.text--darken-4 {
+  color: #843300 !important;
+  caret-color: #843300 !important;
+}
+.v-application .error {
+  background-color: #d50000 !important;
+  border-color: #d50000 !important;
+}
+.v-application .error--text {
+  color: #d50000 !important;
+  caret-color: #d50000 !important;
+}
+.v-application .error.lighten-5 {
+  background-color: #ffb082 !important;
+  border-color: #ffb082 !important;
+}
+.v-application .error--text.text--lighten-5 {
+  color: #ffb082 !important;
+  caret-color: #ffb082 !important;
+}
+.v-application .error.lighten-4 {
+  background-color: #ff9268 !important;
+  border-color: #ff9268 !important;
+}
+.v-application .error--text.text--lighten-4 {
+  color: #ff9268 !important;
+  caret-color: #ff9268 !important;
+}
+.v-application .error.lighten-3 {
+  background-color: #ff754e !important;
+  border-color: #ff754e !important;
+}
+.v-application .error--text.text--lighten-3 {
+  color: #ff754e !important;
+  caret-color: #ff754e !important;
+}
+.v-application .error.lighten-2 {
+  background-color: #ff5736 !important;
+  border-color: #ff5736 !important;
+}
+.v-application .error--text.text--lighten-2 {
+  color: #ff5736 !important;
+  caret-color: #ff5736 !important;
+}
+.v-application .error.lighten-1 {
+  background-color: #f6361d !important;
+  border-color: #f6361d !important;
+}
+.v-application .error--text.text--lighten-1 {
+  color: #f6361d !important;
+  caret-color: #f6361d !important;
+}
+.v-application .error.darken-1 {
+  background-color: #b40000 !important;
+  border-color: #b40000 !important;
+}
+.v-application .error--text.text--darken-1 {
+  color: #b40000 !important;
+  caret-color: #b40000 !important;
+}
+.v-application .error.darken-2 {
+  background-color: #950000 !important;
+  border-color: #950000 !important;
+}
+.v-application .error--text.text--darken-2 {
+  color: #950000 !important;
+  caret-color: #950000 !important;
+}
+.v-application .error.darken-3 {
+  background-color: #770000 !important;
+  border-color: #770000 !important;
+}
+.v-application .error--text.text--darken-3 {
+  color: #770000 !important;
+  caret-color: #770000 !important;
+}
+.v-application .error.darken-4 {
+  background-color: #5c0000 !important;
+  border-color: #5c0000 !important;
+}
+.v-application .error--text.text--darken-4 {
+  color: #5c0000 !important;
+  caret-color: #5c0000 !important;
+}
+.v-application .info {
+  background-color: #2196f3 !important;
+  border-color: #2196f3 !important;
+}
+.v-application .info--text {
+  color: #2196f3 !important;
+  caret-color: #2196f3 !important;
+}
+.v-application .info.lighten-5 {
+  background-color: #d4ffff !important;
+  border-color: #d4ffff !important;
+}
+.v-application .info--text.text--lighten-5 {
+  color: #d4ffff !important;
+  caret-color: #d4ffff !important;
+}
+.v-application .info.lighten-4 {
+  background-color: #b5ffff !important;
+  border-color: #b5ffff !important;
+}
+.v-application .info--text.text--lighten-4 {
+  color: #b5ffff !important;
+  caret-color: #b5ffff !important;
+}
+.v-application .info.lighten-3 {
+  background-color: #95e8ff !important;
+  border-color: #95e8ff !important;
+}
+.v-application .info--text.text--lighten-3 {
+  color: #95e8ff !important;
+  caret-color: #95e8ff !important;
+}
+.v-application .info.lighten-2 {
+  background-color: #75ccff !important;
+  border-color: #75ccff !important;
+}
+.v-application .info--text.text--lighten-2 {
+  color: #75ccff !important;
+  caret-color: #75ccff !important;
+}
+.v-application .info.lighten-1 {
+  background-color: #51b0ff !important;
+  border-color: #51b0ff !important;
+}
+.v-application .info--text.text--lighten-1 {
+  color: #51b0ff !important;
+  caret-color: #51b0ff !important;
+}
+.v-application .info.darken-1 {
+  background-color: #007cd6 !important;
+  border-color: #007cd6 !important;
+}
+.v-application .info--text.text--darken-1 {
+  color: #007cd6 !important;
+  caret-color: #007cd6 !important;
+}
+.v-application .info.darken-2 {
+  background-color: #0064ba !important;
+  border-color: #0064ba !important;
+}
+.v-application .info--text.text--darken-2 {
+  color: #0064ba !important;
+  caret-color: #0064ba !important;
+}
+.v-application .info.darken-3 {
+  background-color: #004d9f !important;
+  border-color: #004d9f !important;
+}
+.v-application .info--text.text--darken-3 {
+  color: #004d9f !important;
+  caret-color: #004d9f !important;
+}
+.v-application .info.darken-4 {
+  background-color: #003784 !important;
+  border-color: #003784 !important;
+}
+.v-application .info--text.text--darken-4 {
+  color: #003784 !important;
+  caret-color: #003784 !important;
+}
+.v-application .success {
+  background-color: #2e7d32 !important;
+  border-color: #2e7d32 !important;
+}
+.v-application .success--text {
+  color: #2e7d32 !important;
+  caret-color: #2e7d32 !important;
+}
+.v-application .success.lighten-5 {
+  background-color: #b8ffb2 !important;
+  border-color: #b8ffb2 !important;
+}
+.v-application .success--text.text--lighten-5 {
+  color: #b8ffb2 !important;
+  caret-color: #b8ffb2 !important;
+}
+.v-application .success.lighten-4 {
+  background-color: #9ceb97 !important;
+  border-color: #9ceb97 !important;
+}
+.v-application .success--text.text--lighten-4 {
+  color: #9ceb97 !important;
+  caret-color: #9ceb97 !important;
+}
+.v-application .success.lighten-3 {
+  background-color: #80ce7c !important;
+  border-color: #80ce7c !important;
+}
+.v-application .success--text.text--lighten-3 {
+  color: #80ce7c !important;
+  caret-color: #80ce7c !important;
+}
+.v-application .success.lighten-2 {
+  background-color: #65b263 !important;
+  border-color: #65b263 !important;
+}
+.v-application .success--text.text--lighten-2 {
+  color: #65b263 !important;
+  caret-color: #65b263 !important;
+}
+.v-application .success.lighten-1 {
+  background-color: #4a974a !important;
+  border-color: #4a974a !important;
+}
+.v-application .success--text.text--lighten-1 {
+  color: #4a974a !important;
+  caret-color: #4a974a !important;
+}
+.v-application .success.darken-1 {
+  background-color: #0a631a !important;
+  border-color: #0a631a !important;
+}
+.v-application .success--text.text--darken-1 {
+  color: #0a631a !important;
+  caret-color: #0a631a !important;
+}
+.v-application .success.darken-2 {
+  background-color: #004b01 !important;
+  border-color: #004b01 !important;
+}
+.v-application .success--text.text--darken-2 {
+  color: #004b01 !important;
+  caret-color: #004b01 !important;
+}
+.v-application .success.darken-3 {
+  background-color: #003300 !important;
+  border-color: #003300 !important;
+}
+.v-application .success--text.text--darken-3 {
+  color: #003300 !important;
+  caret-color: #003300 !important;
+}
+.v-application .success.darken-4 {
+  background-color: #002100 !important;
+  border-color: #002100 !important;
+}
+.v-application .success--text.text--darken-4 {
+  color: #002100 !important;
+  caret-color: #002100 !important;
+}
+.v-application .warning {
+  background-color: #d81b60 !important;
+  border-color: #d81b60 !important;
+}
+.v-application .warning--text {
+  color: #d81b60 !important;
+  caret-color: #d81b60 !important;
+}
+.v-application .warning.lighten-5 {
+  background-color: #ffbbe4 !important;
+  border-color: #ffbbe4 !important;
+}
+.v-application .warning--text.text--lighten-5 {
+  color: #ffbbe4 !important;
+  caret-color: #ffbbe4 !important;
+}
+.v-application .warning.lighten-4 {
+  background-color: #ff9dc8 !important;
+  border-color: #ff9dc8 !important;
+}
+.v-application .warning--text.text--lighten-4 {
+  color: #ff9dc8 !important;
+  caret-color: #ff9dc8 !important;
+}
+.v-application .warning.lighten-3 {
+  background-color: #ff80ad !important;
+  border-color: #ff80ad !important;
+}
+.v-application .warning--text.text--lighten-3 {
+  color: #ff80ad !important;
+  caret-color: #ff80ad !important;
+}
+.v-application .warning.lighten-2 {
+  background-color: #ff6292 !important;
+  border-color: #ff6292 !important;
+}
+.v-application .warning--text.text--lighten-2 {
+  color: #ff6292 !important;
+  caret-color: #ff6292 !important;
+}
+.v-application .warning.lighten-1 {
+  background-color: #f74379 !important;
+  border-color: #f74379 !important;
+}
+.v-application .warning--text.text--lighten-1 {
+  color: #f74379 !important;
+  caret-color: #f74379 !important;
+}
+.v-application .warning.darken-1 {
+  background-color: #b90049 !important;
+  border-color: #b90049 !important;
+}
+.v-application .warning--text.text--darken-1 {
+  color: #b90049 !important;
+  caret-color: #b90049 !important;
+}
+.v-application .warning.darken-2 {
+  background-color: #9a0032 !important;
+  border-color: #9a0032 !important;
+}
+.v-application .warning--text.text--darken-2 {
+  color: #9a0032 !important;
+  caret-color: #9a0032 !important;
+}
+.v-application .warning.darken-3 {
+  background-color: #7b001e !important;
+  border-color: #7b001e !important;
+}
+.v-application .warning--text.text--darken-3 {
+  color: #7b001e !important;
+  caret-color: #7b001e !important;
+}
+.v-application .warning.darken-4 {
+  background-color: #5e0004 !important;
+  border-color: #5e0004 !important;
+}
+.v-application .warning--text.text--darken-4 {
+  color: #5e0004 !important;
+  caret-color: #5e0004 !important;
+}
+.v-application .admin {
+  background-color: #b71c1c !important;
+  border-color: #b71c1c !important;
+}
+.v-application .admin--text {
+  color: #b71c1c !important;
+  caret-color: #b71c1c !important;
+}
+.v-application .admin.lighten-5 {
+  background-color: #ffaf95 !important;
+  border-color: #ffaf95 !important;
+}
+.v-application .admin--text.text--lighten-5 {
+  color: #ffaf95 !important;
+  caret-color: #ffaf95 !important;
+}
+.v-application .admin.lighten-4 {
+  background-color: #ff937b !important;
+  border-color: #ff937b !important;
+}
+.v-application .admin--text.text--lighten-4 {
+  color: #ff937b !important;
+  caret-color: #ff937b !important;
+}
+.v-application .admin.lighten-3 {
+  background-color: #ff7762 !important;
+  border-color: #ff7762 !important;
+}
+.v-application .admin--text.text--lighten-3 {
+  color: #ff7762 !important;
+  caret-color: #ff7762 !important;
+}
+.v-application .admin.lighten-2 {
+  background-color: #f75b4a !important;
+  border-color: #f75b4a !important;
+}
+.v-application .admin--text.text--lighten-2 {
+  color: #f75b4a !important;
+  caret-color: #f75b4a !important;
+}
+.v-application .admin.lighten-1 {
+  background-color: #d73e32 !important;
+  border-color: #d73e32 !important;
+}
+.v-application .admin--text.text--lighten-1 {
+  color: #d73e32 !important;
+  caret-color: #d73e32 !important;
+}
+.v-application .admin.darken-1 {
+  background-color: #980005 !important;
+  border-color: #980005 !important;
+}
+.v-application .admin--text.text--darken-1 {
+  color: #980005 !important;
+  caret-color: #980005 !important;
+}
+.v-application .admin.darken-2 {
+  background-color: #7a0000 !important;
+  border-color: #7a0000 !important;
+}
+.v-application .admin--text.text--darken-2 {
+  color: #7a0000 !important;
+  caret-color: #7a0000 !important;
+}
+.v-application .admin.darken-3 {
+  background-color: #5e0000 !important;
+  border-color: #5e0000 !important;
+}
+.v-application .admin--text.text--darken-3 {
+  color: #5e0000 !important;
+  caret-color: #5e0000 !important;
+}
+.v-application .admin.darken-4 {
+  background-color: #480000 !important;
+  border-color: #480000 !important;
+}
+.v-application .admin--text.text--darken-4 {
+  color: #480000 !important;
+  caret-color: #480000 !important;
+}
+.v-application .tertiary {
+  background-color: #1e88e5 !important;
+  border-color: #1e88e5 !important;
+}
+.v-application .tertiary--text {
+  color: #1e88e5 !important;
+  caret-color: #1e88e5 !important;
+}
+.v-application .tertiary.lighten-5 {
+  background-color: #cfffff !important;
+  border-color: #cfffff !important;
+}
+.v-application .tertiary--text.text--lighten-5 {
+  color: #cfffff !important;
+  caret-color: #cfffff !important;
+}
+.v-application .tertiary.lighten-4 {
+  background-color: #b0f5ff !important;
+  border-color: #b0f5ff !important;
+}
+.v-application .tertiary--text.text--lighten-4 {
+  color: #b0f5ff !important;
+  caret-color: #b0f5ff !important;
+}
+.v-application .tertiary.lighten-3 {
+  background-color: #91d8ff !important;
+  border-color: #91d8ff !important;
+}
+.v-application .tertiary--text.text--lighten-3 {
+  color: #91d8ff !important;
+  caret-color: #91d8ff !important;
+}
+.v-application .tertiary.lighten-2 {
+  background-color: #70bdff !important;
+  border-color: #70bdff !important;
+}
+.v-application .tertiary--text.text--lighten-2 {
+  color: #70bdff !important;
+  caret-color: #70bdff !important;
+}
+.v-application .tertiary.lighten-1 {
+  background-color: #4da2ff !important;
+  border-color: #4da2ff !important;
+}
+.v-application .tertiary--text.text--lighten-1 {
+  color: #4da2ff !important;
+  caret-color: #4da2ff !important;
+}
+.v-application .tertiary.darken-1 {
+  background-color: #006fc9 !important;
+  border-color: #006fc9 !important;
+}
+.v-application .tertiary--text.text--darken-1 {
+  color: #006fc9 !important;
+  caret-color: #006fc9 !important;
+}
+.v-application .tertiary.darken-2 {
+  background-color: #0057ad !important;
+  border-color: #0057ad !important;
+}
+.v-application .tertiary--text.text--darken-2 {
+  color: #0057ad !important;
+  caret-color: #0057ad !important;
+}
+.v-application .tertiary.darken-3 {
+  background-color: #004092 !important;
+  border-color: #004092 !important;
+}
+.v-application .tertiary--text.text--darken-3 {
+  color: #004092 !important;
+  caret-color: #004092 !important;
+}
+.v-application .tertiary.darken-4 {
+  background-color: #002b78 !important;
+  border-color: #002b78 !important;
+}
+.v-application .tertiary--text.text--darken-4 {
+  color: #002b78 !important;
+  caret-color: #002b78 !important;
+}</style><link rel="preload" href="../_nuxt/dfff57f4-5f684ed.js" as="script"><link rel="preload" href="../_nuxt/3bd87d5.js" as="script"><link rel="preload" href="../_nuxt/css/0e1f36c.css" as="style"><link rel="preload" href="../_nuxt/0515138.js" as="script"><link rel="preload" href="../_nuxt/css/704d84b.css" as="style"><link rel="preload" href="../_nuxt/dfff57f4-1ff6dc0.js" as="script"><link rel="preload" href="../_nuxt/css/0372ad1.css" as="style"><link rel="preload" href="../_nuxt/dfff57f4-cd1be1c.js" as="script"><link rel="preload" href="../_nuxt/css/47903a7.css" as="style"><link rel="preload" href="../_nuxt/1a9b5bc.js" as="script"><link rel="preload" href="../_nuxt/css/ae59b58.css" as="style"><link rel="preload" href="../_nuxt/2a67dbe.js" as="script"><link rel="preload" href="../_nuxt/css/632dc66.css" as="style"><link rel="preload" href="../_nuxt/0601ae9.js" as="script"><link rel="preload" href="../_nuxt/css/4180938.css" as="style"><link rel="preload" href="../_nuxt/513efd3.js" as="script"><link rel="preload" href="http://data.ademe.fr/_nuxt/css/ff6b474.css" as="style"><link rel="preload" href="http://data.ademe.fr/_nuxt/dfff57f4-8164423.js" as="script"><link rel="stylesheet" href="../_nuxt/css/0e1f36c.css"><link rel="stylesheet" href="../_nuxt/css/704d84b.css"><link rel="stylesheet" href="../_nuxt/css/0372ad1.css"><link rel="stylesheet" href="../_nuxt/css/47903a7.css"><link rel="stylesheet" href="../_nuxt/css/ae59b58.css"><link rel="stylesheet" href="../_nuxt/css/632dc66.css"><link rel="stylesheet" href="../_nuxt/css/4180938.css"><link rel="stylesheet" href="http://data.ademe.fr/_nuxt/css/ff6b474.css">
+  </head>
+  <body >
+    <div data-server-rendered="true" id="__nuxt"><!----><div id="__layout"><div data-app="true" id="app" class="v-application v-application--is-ltr theme--light"><div class="v-application--wrap"><!----> <header data-fetch-key="0" class="v-sheet theme--light elevation-6 v-toolbar v-toolbar--extended v-app-bar v-app-bar--fixed main-app-bar mb-3 app-bar-xs area--light app-bar-fluid" style="height:65px;margin-top:0px;transform:translateY(0px);left:0px;right:0px;max-height:192px;"><div class="v-toolbar__content" style="height:1px;"></div><div class="v-toolbar__extension" style="height:64px;"><div style="float:left;"><a href="../../www.ademe.fr/index.html" target="blank" class="mr-3" style="height:56px;display:block;"><img src="https://data.ademe.fr/api/v1/portals/efWMeL1ZP/assets/logo?draft=false&amp;hash=fit-2e58cae358.png" alt="Portail open data de l'ADEME" style="max-height:56px;max-width:0px;"></a></div> <div class="row nav-tabs-or-menu mx-0" style="overflow:hidden;"><div class="v-menu" data-v-c6f29c1c><button type="button" title="Menu de navigation" class="font-weight-bold v-btn v-btn--text v-btn--tile theme--light v-size--default" style="height:64px;" data-v-c6f29c1c><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mx-1 mdi mdi-menu theme--light" data-v-c6f29c1c></i> <!----></span></button><!----></div> <div class="v-tabs v-tabs--centered theme--light" style="display:none;"><div role="tablist" class="v-item-group theme--light v-slide-group v-tabs-bar v-tabs-bar--is-mobile primary--text transparent" style="height:64px;"><div class="v-slide-group__prev v-slide-group__prev--disabled"><!----></div><div class="v-slide-group__wrapper"><div class="v-slide-group__content v-tabs-bar__content"><div class="v-tabs-slider-wrapper" style="transition:none;"><div class="v-tabs-slider"></div></div> <a href="../index.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Accueil
+    </a> <!----><a href="../datasets.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Données
+    </a> <!----><a href="../applications.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Visualisations
+    </a> <!----><a href="dpe.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Info DPE
+    </a> <!----><a href="faq.html" aria-current="page" tabindex="0" aria-selected="false" role="tab" class="v-tab--active v-tab font-weight-bold grey--text text--darken-3">
+      FAQ
+    </a> <!----><a href="../contact.html" tabindex="0" aria-selected="false" role="tab" class="v-tab font-weight-bold grey--text text--darken-3">
+      Contact
+    </a> <!----></div></div><div class="v-slide-group__next v-slide-group__next--disabled"><!----></div></div></div></div> <div class="v-toolbar__items"><!----> <!----></div></div></header> <main class="v-main mt-3" style="padding-top:1px;padding-right:0px;padding-bottom:0px;padding-left:0px;"><div class="v-main__wrap"><!----> <div data-fetch-key="1"><div class="v-dialog__container"><button type="button" class="v-btn v-btn--text theme--light v-size--x-small primary--text" style="position:absolute;right:12px;bottom:0px;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-code-tags theme--light" style="font-size:16px;"></i> Intégrer
+    </span></button><!----></div> <div><!----> <div role="list" class="v-list py-0 pr-2 v-sheet theme--light v-list--dense" style="left:16px;position:fixed;" data-v-d5d744e2><div class="v-subheader theme--light" data-v-d5d744e2>Questions</div> <div role="listbox" class="v-item-group theme--light v-list-item-group primary--text" style="max-width:180px;" data-v-d5d744e2><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Questions relatives au fonctionnement technique des données open source
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Comment faire une requête par API pour extraire des données open data ?
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Est-il possible d’augmenter la vitesse de téléchargement via API ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Quelle est la fréquence de mise à jour de la base de données DPE en open data ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Où peut-on trouver le schéma de données d’un jeu de données (signification et description des champs) ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Quelles sont les options d’extractions de données en open data ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Questions relatives aux données DPE/Audit 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Comment récupérer le DPE d’un bien immobilier ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Pourquoi les données DPE importées sont-elles parfois différentes que dans la source ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Que faire s’il y a une erreur de validité de mon certificat DPE ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Que faire si je détecte une anomalie/erreur sur mon attestation DPE ? 
+          </div> </div></div><div tabindex="0" role="option" aria-selected="false" class="v-list-item v-list-item--link theme--light" data-v-d5d744e2><div class="v-list-item__content" data-v-d5d744e2><div class="v-list-item__title" data-v-d5d744e2>
+            Quelles sont les modalités d’utilisation des données DPE ou autres données open data ? 
+          </div> </div></div></div></div> <div class="container"><div id="element0"><div class="page-element page-element-title"><h2 class="text-h4 my-4 text-center"><!---->
+    Questions relatives au fonctionnement technique des données open source
+  </h2> <!----><!----><!----></div></div><div id="element1"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Comment faire une requête par API pour extraire des données open data ?
+  </h2> <!----><!----><!----></div></div><div id="element2"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Une requête par API consiste à envoyer une demande à un serveur pour obtenir ou manipuler des données via une interface programmatique. Pour ce faire, il faut cliquer sur l’icône rouage en haut à droite de la page (voir ci-dessous). 
+Vous pouvez retrouver un court tutoriel montrant comment connecter des données via API sur un fichier Excel <a href="https://www.loom.com/share/411a6993752f407fb1e30b0552e1ccd3?sid=13ed3e1f-7057-4b30-b9e4-074ca76bb30e">ici</a>. </p>
+</div> <!----><!----><!----></div></div><div id="element3"><div class="page-element page-element-image"><!----> <!----><!----><!----><!----><!----></div></div><div id="element4"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Est-il possible d’augmenter la vitesse de téléchargement via API ? 
+  </h2> <!----><!----><!----></div></div><div id="element5"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Non, il n’est pas possible d’augmenter la vitesse de téléchargement via API. </p>
+<ul>
+<li><p>Un utilisateur anonyme ne peut pas effectuer plus de 600 requêtes par interval de 60 secondes. Sa vitesse de téléchargement totale sera limitée à 2 MB/s pour les contenus statiques (fichiers de données, pièces jointes, etc.) et à 500 kB/s pour les autres appels. </p>
+</li>
+<li><p>Un utilisateur authentifié (session ou clé d'API) ne peut pas effectuer plus de 1200 requêtes par interval de 60 secondes. Sa vitesse de téléchargement totale sera limitée à 8 MB/s pour les contenus statiques (fichiers de données, pièces jointes, etc.) et à 1 MB/s pour les autres appels.</p>
+</li>
+</ul>
+<p>Une documentation sur la fonctionnalité API de Koumoul est disponible <a href="https://docs.koumoul.com/pages/utiliser-lapi">ici</a>. </p>
+</div> <!----><!----><!----></div></div><div id="element6"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Quelle est la fréquence de mise à jour de la base de données DPE en open data ? 
+  </h2> <!----><!----><!----></div></div><div id="element7"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Les données des DPE Logements existants (depuis juillet 2021) sont mises à jour mensuellement. La date de la dernière mise à jour est indiquée en haut de la page (voir exemple ci-dessous). </p>
+</div> <!----><!----><!----></div></div><div id="element8"><div class="page-element page-element-image"><!----> <!----><!----><!----><!----><!----></div></div><div id="element9"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Où peut-on trouver le schéma de données d’un jeu de données (signification et description des champs) ? 
+  </h2> <!----><!----><!----></div></div><div id="element10"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Les informations relatives aux données sont disponibles en cliquant sur l’icône <em>liste</em> (voir ci-dessous). 
+Dans de nombreux jeux de données, des informations supplémentaires peuvent également être trouvée en cliquant sur l’icône <em>trombone</em> (deuxième à droite de l’icône liste ci-dessus). Plusieurs documents tels que le modèle de données ainsi qu’un dictionnaire de données peuvent y être retrouvés. </p>
+</div> <!----><!----><!----></div></div><div id="element11"><div class="page-element page-element-image"><!----> <!----><!----><!----><!----><!----></div></div><div id="element12"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Quelles sont les options d’extractions de données en open data ? 
+  </h2> <!----><!----><!----></div></div><div id="element13"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Il est possible de télécharger les données mise à disposition sur le portail open data de l’ADEME avec les options suivantes :  </p>
+<ul>
+<li>Format d’origine  </li>
+<li>Format csv (format textuel pour tous logiciels tableurs (séparateur ",")) </li>
+<li>Format xlsx (format adapté pour Excel) </li>
+<li>Format ODS (format adapté pour Libre Office et autres logiciels tableurs libres) </li>
+<li>Format geojson (format portable pour données géographiques) </li>
+<li>Via API (un tutoriel est disponible <a href="https://www.loom.com/share/411a6993752f407fb1e30b0552e1ccd3?sid=13ed3e1f-7057-4b30-b9e4-074ca76bb30e">ici</a>)</li>
+</ul>
+<p>A partir de l’icône visualisation de la table (deuxième icône en partant de la gauche), vous accédez directement aux données (voir capture d’écran ci-dessous). Cela vous permet ensuite de réduire le volume de données lors de l’export, par exemple en filtrant une colonne pour avoir moins de lignes, ou bien en choisissant de masquer des colonnes (de façon individuelle en cliquant sur la colonne ou bien en cliquant sur l’icône du milieu en haut à droite).</p>
+<p>Lorsqu’un jeu de donnée contient plus de 10 000 lignes, l’export dans certains formats (tel que xlsx) requiert le jeu de donnée soit filtré à partir de la vue tableau. </p>
+</div> <!----><!----><!----></div></div><div id="element14"><div class="page-element page-element-image"><!----> <!----><!----><!----><!----><!----></div></div><div id="element15"><div class="page-element page-element-divider"><div class="my-6"><hr role="separator" aria-orientation="horizontal" class="v-divider theme--light"></div> <!----><!----><!----></div></div><div id="element16"><div class="page-element page-element-title"><h2 class="text-h4 my-4 text-center"><!---->
+    Questions relatives aux données DPE/Audit 
+  </h2> <!----><!----><!----></div></div><div id="element17"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Comment récupérer le DPE d’un bien immobilier ? 
+  </h2> <!----><!----><!----></div></div><div id="element18"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>La méthode la plus simple et la plus directe est de se rendre directement sur le <a href="https://observatoire-dpe-audit.ademe.fr/donnees-dpe-publiques">site internet</a> de l’observatoire DPE/Audit, choisir la catégorie voulue (logement existant, logement neuf, tertiaire) et rentrer le numéro DPE du bien immobilier.  </p>
+<p>Une méthode alternative pour récupérer le DPE d’un bien immobilier est de cliquer sur l’icône tableau avec œil (voir ci-dessous) pour avoir un aperçu du jeu de données. Ensuite, utiliser un mix entre la barre de recherche et le filtrage des colonnes pour trouver le DPE du bien immobilier à l’adresse souhaitée.  </p>
+</div> <!----><!----><!----></div></div><div id="element19"><div class="page-element page-element-image"><!----> <!----><!----><!----><!----><!----></div></div><div id="element20"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Pourquoi les données DPE importées sont-elles parfois différentes que dans la source ? 
+  </h2> <!----><!----><!----></div></div><div id="element21"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Dans le cas où votre certificat DPE a une erreur de validité ou tout autre erreur, veuillez consulter la <a href="https://observatoire-dpe-audit.ademe.fr/faq">FAQ</a> de l’observatoire DPE/Audit. </p>
+</div> <!----><!----><!----></div></div><div id="element22"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Que faire s’il y a une erreur de validité de mon certificat DPE ? 
+  </h2> <!----><!----><!----></div></div><div id="element23"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Dans le cas où votre certificat DPE a une erreur de validité ou tout autre erreur, veuillez consulter la <a href="https://observatoire-dpe-audit.ademe.fr/faq">FAQ</a> de l’observatoire DPE/Audit. </p>
+</div> <!----><!----><!----></div></div><div id="element24"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Que faire si je détecte une anomalie/erreur sur mon attestation DPE ? 
+  </h2> <!----><!----><!----></div></div><div id="element25"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>Dans le cas où votre certificat DPE a une erreur de validité ou tout autre erreur, veuillez consulter la <a href="https://observatoire-dpe-audit.ademe.fr/faq">FAQ</a> de l’observatoire DPE/Audit. </p>
+</div> <!----><!----><!----></div></div><div id="element26"><div class="page-element page-element-title"><h2 class="text-h6 my-2 primary--text"><!---->
+    Quelles sont les modalités d’utilisation des données DPE ou autres données open data ? 
+  </h2> <!----><!----><!----></div></div><div id="element27"><div class="page-element page-element-text"><div class="pb-6" style="overflow-wrap:break-word;"><p>La quasi-totalité des données publiées sur le portail open data de l’ADEME sont en licence ouverte. Dans le cadre de la politique de l’Etat en faveur de l’ouverture des données publiques (« Open Data »), Etalab a conçu la « Licence Ouverte / Open License ». Cette licence, élaborée en concertation avec l’ensemble des acteurs concernés, facilite et encourage la réutilisation des données publiques mises à disposition gratuitement. </p>
+<p>Plus d’informations peuvent trouvées sur <a href="https://www.etalab.gouv.fr/licence-ouverte-open-licence/">cette page</a>.  </p>
+</div> <!----><!----><!----></div></div> <!----></div></div> <!----> <!----> <!----></div> <!----></div></main> <button type="button" title="Remonter au début de la page" aria-label="Remonter au début de la page" class="transition-swing v-btn v-btn--bottom v-btn--is-elevated v-btn--fab v-btn--fixed v-btn--has-bg v-btn--right v-btn--round theme--light v-size--large primary" style="display:none;z-index:6;"><span class="v-btn__content"><i aria-hidden="true" class="v-icon notranslate mdi mdi-chevron-up theme--light"></i></span></button> <!----> <footer class="v-footer v-sheet theme--light main-footer pa-0 area--light mt-5"><div class="v-card v-sheet theme--light rounded-0" style="width:100%;background-color:#ffffff;border-color:#ffffff;"><div class="container"><div class="row mx-0 my-2 text-center align-center justify-center"><!----> <!----></div> <!----> <div class="row mx-0 my-2"><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../../agirpourlatransition.ademe.fr/conditions-generales-dutilisation.html">Conditions d'utilisation</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../../www.ademe.fr/index.html">Site institutionnel</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../../www.ademe.fr/content/contacter.html">Nous contacter</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../../agirpourlatransition.ademe.fr/index.html"> Agir pour la transition écologique</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="https://twitter.com/ademe">Twitter</a></div><div class="pa-0 col-sm-4 offset-sm-2 col-10 offset-2"><a href="../privacy-policy.html">
+        Politique de confidentialité
+      </a></div></div> <!----> <!----></div> <hr role="separator" aria-orientation="horizontal" class="v-divider theme--light"> <div class="container text-center py-1"><span>©2026 — </span><strong><a href="https://koumoul.com/">Koumoul</a></strong></div></div></footer></div></div></div></div><script>window.__NUXT__=(function(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X){C["5TsZO6IU7N3pnCsX9jcjH"]="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323335353437333561346633363439353533373465333337303665343337333538333936613633366134382f61356233333261386234383735333963346437316263633133363862616665652f4641512d352e706e67?width=1785&height=800";C.GX5DZBNJtq2PBNHe_pW0A="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323437353833353434356134323465346137343731333235303432346534383635356637303537333034312f32336339643030653565613530356366313336353764613338656166393365382f4641512d342e706e67?width=1785&height=800";C.MT0Gyw807D24ZIPUtfelO="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323464353433303437373937373338333033373434333233343561343935303535373436363635366334662f66303739633365333030356533623637653539336136313662336264376665342f4641512d332e706e67?width=1785&height=800";C.z_iUa2S3o1kjdU5ebe3d4="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323761356636393535363133323533333336663331366236613634353533353635363236353333363433342f33356236333239626130306338333931616531363561383134623334343861352f4641512d312e706e67?width=1785&height=800";C.n2iXTPuGbnwM1vAYWTtsH="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323665333236393538353435303735343736323665373734643331373634313539353735343734373334382f33613034396531393031643764663262666264653764313133343762336636352f4641512d322e706e67?width=1785&height=800";C.zaMbjSiVjhvOLX9o6HtDe="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323761363134643632366135333639353636613638373634663463353833393666333634383734343436352f33613034396531393031643764663262666264653764313133343762336636352f4641512d322e706e67?width=1785&height=800";C.Nf3lKTr9p87QxS2jcEiTf="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323465363633333663346235343732333937303338333735313738353333323661363334353639353436362f33613034396531393031643764663262666264653764313133343762336636352f4641512d322e706e67?width=1785&height=800";C.Mi4AHxI7bI9EOUoiRLroE="../https_.html\u002F\u002Fdata.ademe.fr\u002Fdata-fair\u002Fapi\u002Fv1\u002Fdatasets\u002Fportals-images-efwmel1zp\u002Fthumbnail\u002F2f6174746163686d656e74732f3636363137313232326332323464363933343431343837383439333736323439333934353466353536663639353234633732366634352f65373837376530376138323064356637646138373930313431643165653833362f4641512d312e706e67?width=1785&height=800";D.assets={logo:{name:"RF & ADEME.png",hash:"fit-2e58cae358.png"},home:{name:"Open data ADEME 1.png",hash:"fit-c9484ba6c9.png"},favicon:{name:"LogoAdeme2020_FR_RVB.jpg",hash:"fit-d7749fd80a.png"},font2:{name:"Marianne-ExtraBold.woff2",lastModified:"2025-10-13T13:53:30.087Z",size:41988,type:E,hash:"f927ded015"},font1:{name:"Marianne-Regular.woff2",lastModified:"2025-10-13T13:53:19.898Z",size:41328,type:E,hash:"eb551203b0"}};D.title=B;D.authentication="optional";D.homeImageAlwaysVisible=b;D.metaDescription="Portail open data de l'ADEME. Accès aux jeux de données et aux visualisations des données de l'ADEME; agence de la transition écologique.";D.themeColor="#0D47A2";D.buttonOptions=["alwaysUnderline","hoverUnderline"];D.infoCardBackgroundColor="lightGrey";D.infoCardOptions=[];D.actionCardBackgroundColor=m;D.actionCardOptions=["hoverElevate",j];D.radius=4;D.elevation=u;D.backgroundColor=m;D.secondaryBackgroundColor="#AAA1A1";D.secondaryColor=F;D.topicsBackgroundColor="individual";D.actionCardHorizontalOptions=[j,"flat","hoverColorTitle","hoverColorBorder"];D.actionCardHorizontalBackgroundColor=m;D.navLinkMode="link";D.navLinkColor=G;D.tertiaryColor=F;D.headingsFont={source:H,name:"font2",label:"Police 2 (Marianne-Bold.woff2)"};D.bodyFont={source:H,name:"font1",label:"Police 1 (Marianne-Regular.woff2)"};D.appBarTransparency=a;D.appBarBehavior="stick";D.appBarColor=m;D.appBarActiveOptions=["slider","color"];D.appBarFluid=a;D.appBarFontColorPrimary=b;D.appBarAdditionalLinks=[];D.website=I;D.titleColor=J;D.headerColor="page";D.headerNoTitle=b;D.useHtmlTitle=b;D.headerLogo2="../https_.html\u002F\u002Fcellule-strategie-numerique-adem.gitbook.io\u002F~gitbook\u002Fimage?url=https:%2F%2F4251515518-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F2jK8JaUieA84hk2TJR3v%252Fuploads%252FjiBdH9uzuChCqRrgYFTU%252FLogo%2520Fabrique%2520-%2520small.jpg%3Falt=media%26token=50c7bfac-218c-4947-8dec-13efab2749c3&width=768&dpr=1&quality=100&sign=4aab3d5169efc1409f0e3aa8ad197f26b472b5c5bdf2d4a28515a21abca1a87d";D.headerHide=a;D.footerColor="#FFFFFF";D.footerLinks=[{type:n,href:"https:\u002F\u002Fagirpourlatransition.ademe.fr\u002Fconditions-generales-dutilisation",title:"Conditions d'utilisation"},{type:n,href:I,title:"Site institutionnel"},{type:n,href:"https:\u002F\u002Fwww.ademe.fr\u002Fcontent\u002Fcontacter",title:"Nous contacter"},{type:n,title:" Agir pour la transition écologique",href:"https:\u002F\u002Fagirpourlatransition.ademe.fr\u002F"},{type:n,title:"Twitter",href:"https:\u002F\u002Ftwitter.com\u002Fademe"}];D.footerImportantLinks=[];D.footerExtraLogos=[];D.footerLinksMode="columns";D.footerCopyrightAsLogo=b;D.footerSocial=a;D.footerBackgroundImage=i;D.footerSitemap=b;D.footerPrivacyPolicy=a;D.homeImageAsBanner=b;D.description="\u003Cp\u003EÉtablissement public à caractère industriel et commercial, placé sous la tutelle conjointe des ministères en charge de la Transition écologique et solidaire et de l’Enseignement supérieur et de la Recherche, l’ADEME participe à la mise en œuvre des politiques publiques dans les domaines de l’environnement, de l’énergie et du développement durable.\u003C\u002Fp\u003E\n\u003Cp\u003EPour répondre aux obligations réglementaires (Loi pour une République numérique) mais également pour accompagner la Transition écologique, l’Agence a décidé de mettre à disposition des entreprises, des collectivités locales, des pouvoirs publics et du grand public, ses données afin de leur permettre de progresser dans leur démarche environnementale et de démultiplier les actions en faveur de la Transition écologique.\u003C\u002Fp\u003E\n\u003Cp\u003ELes données de prospective \"Transition(s) 2050\" sont accessibles sur le portail \u003Ca href=\"https:\u002F\u002Fdata-transitions2050.ademe.fr\"\u003Edata-transitions2050.ademe.fr\u003C\u002Fa\u003E\u003C\u002Fp\u003E\n";D.showKpis=a;D.homeDatasets={type:K,size:u,cardLayout:o};D.homeApplications={type:K,size:u,cardLayout:o};D.showTwitterTimeline=a;D.kpiBackgroundColor=m;D.kpiOptions=[j,"shaped"];D.homeImageHidden=b;D.homeSearchPosition=v;D.homeTopicsPosition=v;D.homeShowSearch=b;D.homeShowTopics=a;D.homeTopicsOptions=[j,L,M];D.homeSearchOptions=[j,L];D.homeLinksOptions=[j,M];D.homeLinks=[];D.homeShowLinks=b;D.showLastNews=b;D.homeLinksPosition=v;D.showEvents=b;D.homeTemplate={type:w};D.datasetThumbnailContain=b;D.datasetsPage={type:N};D.datasetsDefaultSort=O;D.datasetsCardLayout=o;D.datasetThumbnailApplication=b;D.datasetMetaLayout="columnsLeftLarger";D.datasetActionsDisplay=P;D.datasetsOwnerFilter={type:i};D.datasetHideDepartment=a;D.applicationsPage={type:N};D.applicationsCardLayout=o;D.applicationsDirectNavigation=b;D.applicationActionsDisplay=P;D.applicationsDefaultSort=O;D.applicationHideDepartment=a;D.externalReusesPage={type:i};D.usesPage={type:i};D.usesManagement={type:"managers"};D.usesCardLayout=o;D.newsPage={type:i};D.eventsPage={type:i};D.contactEmail="cdo@ademe.fr";D.contactFooterColor=J;D.networks=["twitter","linkedin","reddit","facebook","whatsapp"];D.personalNavigationColor=G;D.personalAccountPages=[];D.personnalHidePages=[];D.analytics={type:i};D.updatedAt="2025-10-13T13:57:39.535Z";D.owner={type:"organization",id:"g1pKfMqaE",name:"ADEME"};Q._id=A;T[0]="organization:mMqHP1AmF";W.faq=C;X[0]={_id:"6798f3516715e6fed00ad18d",updated:{date:"2025-03-20T16:58:35.041Z"},navigation:{type:r,position:s},template:t,title:"Info DPE",id:"dpe"};X[1]={_id:x,updated:{date:y},navigation:{type:r,position:s},template:t,title:h,id:g};return {layout:w,data:[{}],fetch:{"0":{},"1":{page:{_id:x,updated:{id:"TdDk844AU",name:"Laurent MORICE",date:y},created:{id:"rJytCgDTf",name:"Balam Saldana",date:"2024-10-22T07:34:39.277Z"},configDraft:{},config:{elements:[{centered:a,colored:b,titleSize:z,type:d,content:"Questions relatives au fonctionnement technique des données open source"},{centered:b,colored:a,titleSize:e,type:d,content:"Comment faire une requête par API pour extraire des données open data ?"},{type:f,content:"\u003Cp\u003EUne requête par API consiste à envoyer une demande à un serveur pour obtenir ou manipuler des données via une interface programmatique. Pour ce faire, il faut cliquer sur l’icône rouage en haut à droite de la page (voir ci-dessous). \nVous pouvez retrouver un court tutoriel montrant comment connecter des données via API sur un fichier Excel \u003Ca href=\"https:\u002F\u002Fwww.loom.com\u002Fshare\u002F411a6993752f407fb1e30b0552e1ccd3?sid=13ed3e1f-7057-4b30-b9e4-074ca76bb30e\"\u003Eici\u003C\u002Fa\u003E. \u003C\u002Fp\u003E\n"},{type:k,local:{assetId:"z_iUa2S3o1kjdU5ebe3d4",assetTitle:"FAQ-1.png",pageId:g,pageTitle:h,_id:"666171222c227a5f6955613253336f316b6a645535656265336434",_updatedAt:"2024-10-22T07:45:30.529Z",attachmentPath:"666171222c227a5f6955613253336f316b6a645535656265336434\u002F35b6329ba00c8391ae165a814b3448a5\u002FFAQ-1.png"},height:l},{centered:b,colored:a,titleSize:e,type:d,content:"Est-il possible d’augmenter la vitesse de téléchargement via API ? "},{type:f,content:"\u003Cp\u003ENon, il n’est pas possible d’augmenter la vitesse de téléchargement via API. \u003C\u002Fp\u003E\n\u003Cul\u003E\n\u003Cli\u003E\u003Cp\u003EUn utilisateur anonyme ne peut pas effectuer plus de 600 requêtes par interval de 60 secondes. Sa vitesse de téléchargement totale sera limitée à 2 MB\u002Fs pour les contenus statiques (fichiers de données, pièces jointes, etc.) et à 500 kB\u002Fs pour les autres appels. \u003C\u002Fp\u003E\n\u003C\u002Fli\u003E\n\u003Cli\u003E\u003Cp\u003EUn utilisateur authentifié (session ou clé d'API) ne peut pas effectuer plus de 1200 requêtes par interval de 60 secondes. Sa vitesse de téléchargement totale sera limitée à 8 MB\u002Fs pour les contenus statiques (fichiers de données, pièces jointes, etc.) et à 1 MB\u002Fs pour les autres appels.\u003C\u002Fp\u003E\n\u003C\u002Fli\u003E\n\u003C\u002Ful\u003E\n\u003Cp\u003EUne documentation sur la fonctionnalité API de Koumoul est disponible \u003Ca href=\"https:\u002F\u002Fdocs.koumoul.com\u002Fpages\u002Futiliser-lapi\"\u003Eici\u003C\u002Fa\u003E. \u003C\u002Fp\u003E\n"},{centered:b,colored:a,titleSize:e,type:d,content:"Quelle est la fréquence de mise à jour de la base de données DPE en open data ? "},{type:f,content:"\u003Cp\u003ELes données des DPE Logements existants (depuis juillet 2021) sont mises à jour mensuellement. La date de la dernière mise à jour est indiquée en haut de la page (voir exemple ci-dessous). \u003C\u002Fp\u003E\n"},{type:k,local:{assetId:"n2iXTPuGbnwM1vAYWTtsH",assetTitle:"FAQ-2.png",pageId:g,pageTitle:h,_id:"666171222c226e32695854507547626e774d317641595754747348",_updatedAt:"2024-10-22T07:44:46.685Z",attachmentPath:"666171222c226e32695854507547626e774d317641595754747348\u002F3a049e1901d7df2bfbde7d11347b3f65\u002FFAQ-2.png"},height:l},{centered:b,colored:a,titleSize:e,type:d,content:"Où peut-on trouver le schéma de données d’un jeu de données (signification et description des champs) ? "},{type:f,content:"\u003Cp\u003ELes informations relatives aux données sont disponibles en cliquant sur l’icône \u003Cem\u003Eliste\u003C\u002Fem\u003E (voir ci-dessous). \nDans de nombreux jeux de données, des informations supplémentaires peuvent également être trouvée en cliquant sur l’icône \u003Cem\u003Etrombone\u003C\u002Fem\u003E (deuxième à droite de l’icône liste ci-dessus). Plusieurs documents tels que le modèle de données ainsi qu’un dictionnaire de données peuvent y être retrouvés. \u003C\u002Fp\u003E\n"},{type:k,local:{assetId:"MT0Gyw807D24ZIPUtfelO",assetTitle:"FAQ-3.png",pageId:g,pageTitle:h,_id:"666171222c224d54304779773830374432345a4950557466656c4f",_updatedAt:"2024-10-22T07:47:06.395Z",attachmentPath:"666171222c224d54304779773830374432345a4950557466656c4f\u002Ff079c3e3005e3b67e593a616b3bd7fe4\u002FFAQ-3.png"},height:l},{centered:b,colored:a,titleSize:e,type:d,content:"Quelles sont les options d’extractions de données en open data ? "},{type:f,content:"\u003Cp\u003EIl est possible de télécharger les données mise à disposition sur le portail open data de l’ADEME avec les options suivantes :  \u003C\u002Fp\u003E\n\u003Cul\u003E\n\u003Cli\u003EFormat d’origine  \u003C\u002Fli\u003E\n\u003Cli\u003EFormat csv (format textuel pour tous logiciels tableurs (séparateur \",\")) \u003C\u002Fli\u003E\n\u003Cli\u003EFormat xlsx (format adapté pour Excel) \u003C\u002Fli\u003E\n\u003Cli\u003EFormat ODS (format adapté pour Libre Office et autres logiciels tableurs libres) \u003C\u002Fli\u003E\n\u003Cli\u003EFormat geojson (format portable pour données géographiques) \u003C\u002Fli\u003E\n\u003Cli\u003EVia API (un tutoriel est disponible \u003Ca href=\"https:\u002F\u002Fwww.loom.com\u002Fshare\u002F411a6993752f407fb1e30b0552e1ccd3?sid=13ed3e1f-7057-4b30-b9e4-074ca76bb30e\"\u003Eici\u003C\u002Fa\u003E)\u003C\u002Fli\u003E\n\u003C\u002Ful\u003E\n\u003Cp\u003EA partir de l’icône visualisation de la table (deuxième icône en partant de la gauche), vous accédez directement aux données (voir capture d’écran ci-dessous). Cela vous permet ensuite de réduire le volume de données lors de l’export, par exemple en filtrant une colonne pour avoir moins de lignes, ou bien en choisissant de masquer des colonnes (de façon individuelle en cliquant sur la colonne ou bien en cliquant sur l’icône du milieu en haut à droite).\u003C\u002Fp\u003E\n\u003Cp\u003ELorsqu’un jeu de donnée contient plus de 10 000 lignes, l’export dans certains formats (tel que xlsx) requiert le jeu de donnée soit filtré à partir de la vue tableau. \u003C\u002Fp\u003E\n"},{type:k,local:{assetId:"GX5DZBNJtq2PBNHe_pW0A",assetTitle:"FAQ-4.png",pageId:g,pageTitle:h,_id:"666171222c22475835445a424e4a74713250424e48655f70573041",_updatedAt:"2024-10-22T07:48:32.054Z",attachmentPath:"666171222c22475835445a424e4a74713250424e48655f70573041\u002F23c9d00e5ea505cf13657da38eaf93e8\u002FFAQ-4.png"},zoomable:a,height:l},{type:"divider"},{centered:a,colored:b,titleSize:z,type:d,content:"Questions relatives aux données DPE\u002FAudit "},{type:d,centered:b,colored:a,titleSize:e,content:"Comment récupérer le DPE d’un bien immobilier ? "},{type:f,content:"\u003Cp\u003ELa méthode la plus simple et la plus directe est de se rendre directement sur le \u003Ca href=\"https:\u002F\u002Fobservatoire-dpe-audit.ademe.fr\u002Fdonnees-dpe-publiques\"\u003Esite internet\u003C\u002Fa\u003E de l’observatoire DPE\u002FAudit, choisir la catégorie voulue (logement existant, logement neuf, tertiaire) et rentrer le numéro DPE du bien immobilier.  \u003C\u002Fp\u003E\n\u003Cp\u003EUne méthode alternative pour récupérer le DPE d’un bien immobilier est de cliquer sur l’icône tableau avec œil (voir ci-dessous) pour avoir un aperçu du jeu de données. Ensuite, utiliser un mix entre la barre de recherche et le filtrage des colonnes pour trouver le DPE du bien immobilier à l’adresse souhaitée.  \u003C\u002Fp\u003E\n"},{type:k,local:{assetId:"5TsZO6IU7N3pnCsX9jcjH",assetTitle:"FAQ-5.png",pageId:g,pageTitle:h,_id:"666171222c223554735a4f364955374e33706e437358396a636a48",_updatedAt:"2024-10-22T07:59:52.360Z",attachmentPath:"666171222c223554735a4f364955374e33706e437358396a636a48\u002Fa5b332a8b487539c4d71bcc1368bafee\u002FFAQ-5.png"},height:l},{centered:b,colored:a,titleSize:e,type:d,content:"Pourquoi les données DPE importées sont-elles parfois différentes que dans la source ? "},{type:f,content:q},{centered:b,colored:a,titleSize:e,type:d,content:"Que faire s’il y a une erreur de validité de mon certificat DPE ? "},{type:f,content:q},{centered:b,colored:a,titleSize:e,type:d,content:"Que faire si je détecte une anomalie\u002Ferreur sur mon attestation DPE ? "},{type:f,content:q},{centered:b,colored:a,titleSize:e,type:d,content:"Quelles sont les modalités d’utilisation des données DPE ou autres données open data ? "},{type:f,content:"\u003Cp\u003ELa quasi-totalité des données publiées sur le portail open data de l’ADEME sont en licence ouverte. Dans le cadre de la politique de l’Etat en faveur de l’ouverture des données publiques (« Open Data »), Etalab a conçu la « Licence Ouverte \u002F Open License ». Cette licence, élaborée en concertation avec l’ensemble des acteurs concernés, facilite et encourage la réutilisation des données publiques mises à disposition gratuitement. \u003C\u002Fp\u003E\n\u003Cp\u003EPlus d’informations peuvent trouvées sur \u003Ca href=\"https:\u002F\u002Fwww.etalab.gouv.fr\u002Flicence-ouverte-open-licence\u002F\"\u003Ecette page\u003C\u002Fa\u003E.  \u003C\u002Fp\u003E\n"}],toc:{display:"left",title:"Questions"}},navigation:{type:r,position:s},width:"medium",template:t,topics:[],title:h,portal:{_id:A,title:B},id:g,published:a,publishedAt:"2024-11-05",public:a},images:C,height:500}},error:c,state:{config:D,portal:Q,draft:b,initialQuery:R,textDark:"#212121",breadcrumbs:c,publicUrl:p,publicBaseUrl:p,mainPublicUrl:S,html:a,inPortal:a,concepts:c,userPartners:c,whiteLabelOwners:T,childBreadcrumbsRouteName:c,childBreadcrumbItems:c,processingsBasePath:U,notifyBasePath:V,pageImages:W,navigation:{pages:X,datasetsList:c,applicationsList:c,usesList:c,publicUrl:p,publicBaseUrl:p,mainPublicUrl:S,processingsBasePath:U,notifyBasePath:V,initialQuery:R,draft:b,portal:Q,html:a,inPortal:a,config:D,whiteLabelOwners:T,pageImages:W},style:{},session:{user:c,initialized:a,directoryUrl:"https:\u002F\u002Fdata.ademe.fr\u002Fsimple-directory",logoutRedirectUrl:c,cookieName:"id_token",interval:10000,sameSite:c,activeAccountDetails:c,reloadAfterAccountChange:a},i18n:{routeParams:{}},pages:X},serverRendered:a,routePath:"\u002Fpages\u002Ffaq",config:{_app:{basePath:"\u002F",assetsPath:"\u002F_nuxt\u002F",cdnURL:c}}}}(true,false,null,"title","h6","text","faq","FAQ","none","outlined","image",200,"white","external","dense","../https_.html\u002F\u002Fdata.ademe.fr","\u003Cp\u003EDans le cas où votre certificat DPE a une erreur de validité ou tout autre erreur, veuillez consulter la \u003Ca href=\"https:\u002F\u002Fobservatoire-dpe-audit.ademe.fr\u002Ffaq\"\u003EFAQ\u003C\u002Fa\u003E de l’observatoire DPE\u002FAudit. \u003C\u002Fp\u003E\n","direct",10,"blank",3,"belowKpi","default","6717558f1adfd05460cc16b2","2024-11-05T14:53:01.669Z","h4","efWMeL1ZP","Portail open data de l'ADEME",{},{},"","#1E88E5","primary","assets","../https_.html\u002F\u002Fwww.ademe.fr\u002F","grey","lasts","rounded","elevate","infiniteScroll","createdAt","icon",{},{},"../https_.html\u002F\u002Fkoumoul.com\u002Fdata-fair-portals",Array(1),"\u002Fprocessings","\u002Fevents",{},Array(2)));</script><script src="../_nuxt/dfff57f4-5f684ed.js" defer></script><script src="../_nuxt/dfff57f4-cd1be1c.js" defer></script><script src="../_nuxt/1a9b5bc.js" defer></script><script src="../_nuxt/2a67dbe.js" defer></script><script src="../_nuxt/0601ae9.js" defer></script><script src="../_nuxt/513efd3.js" defer></script><script src="http://data.ademe.fr/_nuxt/dfff57f4-8164423.js" defer></script><script src="../_nuxt/3bd87d5.js" defer></script><script src="../_nuxt/0515138.js" defer></script><script src="../_nuxt/dfff57f4-1ff6dc0.js" defer></script>
+  </body>
+
+<!-- Mirrored from data.ademe.fr/pages/faq by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:07 GMT -->
+</html>

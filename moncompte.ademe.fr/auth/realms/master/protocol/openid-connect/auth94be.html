@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html class="login-pf" lang="en" dir="ltr">
+
+
+<!-- Mirrored from moncompte.ademe.fr/auth/realms/master/protocol/openid-connect/auth?response_type=code&redirect_uri=https%3A%2F%2Flibrairie.ademe.fr%2Fopenid-connection&client_id=Librairie&nonce=ef9a89fed341071f54e1defb04e7daf0&state=4ed8876d3e76d0343f4c4407c31c9700&scope=openid+openid by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:01 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="robots" content="noindex, nofollow">
+
+            <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Sign in to Mon Compte Ademe</title>
+    <link rel="icon" href="https://images-moncompte.ademe.fr/favicon.ico" />
+            <link href="https://moncompte.ademe.fr/auth/resources/i4z4u/common/keycloak/vendor/patternfly-v4/patternfly.min.css" rel="stylesheet" />
+            <link href="https://moncompte.ademe.fr/auth/resources/i4z4u/common/keycloak/vendor/patternfly-v3/css/patternfly.min.css" rel="stylesheet" />
+            <link href="https://moncompte.ademe.fr/auth/resources/i4z4u/common/keycloak/vendor/patternfly-v3/css/patternfly-additions.min.css" rel="stylesheet" />
+            <link href="https://moncompte.ademe.fr/auth/resources/i4z4u/common/keycloak/lib/pficon/pficon.css" rel="stylesheet" />
+            <link href="https://moncompte.ademe.fr/auth/resources/i4z4u/login/pns/css/login.css" rel="stylesheet" />
+    <script type="importmap">
+        {
+            "imports": {
+                "rfc4648": "/auth/resources/i4z4u/common/keycloak/vendor/rfc4648/rfc4648.js"
+            }
+        }
+    </script>
+    <script src="https://moncompte.ademe.fr/auth/resources/i4z4u/login/pns/js/menu-button-links.js" type="module"></script>
+    <script type="module">
+        import { startSessionPolling } from "/auth/resources/i4z4u/login/pns/js/authChecker.js";
+
+        startSessionPolling(
+          "/auth/realms/master/login-actions/restart?client_id=Librairie&tab_id=X2YL8uNbNvQ&client_data=eyJydSI6Imh0dHBzOi8vbGlicmFpcmllLmFkZW1lLmZyL29wZW5pZC1jb25uZWN0aW9uIiwicnQiOiJjb2RlIiwic3QiOiI0ZWQ4ODc2ZDNlNzZkMDM0M2Y0YzQ0MDdjMzFjOTcwMCJ9&skip_logout=true"
+        );
+    </script>
+    <script type="module">
+        document.addEventListener("click", (event) => {
+            const link = event.target.closest("a[data-once-link]");
+
+            if (!link) {
+                return;
+            }
+
+            if (link.getAttribute("aria-disabled") === "true") {
+                event.preventDefault();
+                return;
+            }
+
+            const { disabledClass } = link.dataset;
+
+            if (disabledClass) {
+                link.classList.add(...disabledClass.trim().split(/\s+/));
+            }
+
+            link.setAttribute("role", "link");
+            link.setAttribute("aria-disabled", "true");
+        });
+    </script>
+        <script type="module">
+            import { checkAuthSession } from "/auth/resources/i4z4u/login/pns/js/authChecker.js";
+
+            checkAuthSession(
+                "vQtUGzo3BYbqstt7VpWsdjR4TTabtbmuF+/0g6DQrbI"
+            );
+        </script>
+</head>
+
+<body class="" data-page-id="login-login">
+<div class="login-pf-page">
+    <div id="kc-header" class="login-pf-page-header">
+	<img id="logoRF" alt="" title="Logo Mariane" /><img id="logoADEME" title="Logo Ademe" alt=""></img>
+
+        <div id="kc-header-wrapper"
+             class=""><div class="kc-logo-text"><span>My </span><span id="ademe">Ademe</span> <span>Account</span></div></div>
+    </div>
+    <div class="card-pf">
+        <header class="login-pf-header">
+                <div class="pf-c-dropdown" id="kc-locale">
+                    <div id="kc-locale-wrapper" class="">
+                        <div id="kc-locale-dropdown" class="menu-button-links ">
+                            <button tabindex="1" id="kc-current-locale-link" aria-label="languages" aria-haspopup="true" aria-expanded="false" aria-controls="language-switch1">English</button>
+                            <ul role="menu" tabindex="-1" aria-labelledby="kc-current-locale-link" aria-activedescendant="" id="language-switch1" class="pf-c-dropdown__menu pf-m-align-right">
+                                    <li class="" role="none">
+                                        <a role="menuitem" id="language-1" class="pf-c-dropdown__menu-item" href="https://moncompte.ademe.fr/auth/realms/master/login-actions/authenticate?client_id=Librairie&amp;tab_id=X2YL8uNbNvQ&amp;client_data=eyJydSI6Imh0dHBzOi8vbGlicmFpcmllLmFkZW1lLmZyL29wZW5pZC1jb25uZWN0aW9uIiwicnQiOiJjb2RlIiwic3QiOiI0ZWQ4ODc2ZDNlNzZkMDM0M2Y0YzQ0MDdjMzFjOTcwMCJ9&amp;execution=b1c3834c-0eb3-48d6-997a-3967843e9a97&amp;kc_locale=en">English</a>
+                                    </li>
+                                    <li class="" role="none">
+                                        <a role="menuitem" id="language-2" class="pf-c-dropdown__menu-item" href="https://moncompte.ademe.fr/auth/realms/master/login-actions/authenticate?client_id=Librairie&amp;tab_id=X2YL8uNbNvQ&amp;client_data=eyJydSI6Imh0dHBzOi8vbGlicmFpcmllLmFkZW1lLmZyL29wZW5pZC1jb25uZWN0aW9uIiwicnQiOiJjb2RlIiwic3QiOiI0ZWQ4ODc2ZDNlNzZkMDM0M2Y0YzQ0MDdjMzFjOTcwMCJ9&amp;execution=b1c3834c-0eb3-48d6-997a-3967843e9a97&amp;kc_locale=fr">French (Français)</a>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <h1 id="kc-page-title">        Sign in to your account
+
+</h1>
+      </header>
+      <div id="kc-content">
+        <div id="kc-content-wrapper">
+
+
+    <div id="kc-form">
+      <div id="kc-form-wrapper">
+            <form id="kc-form-login" onsubmit="login.disabled = true; return true;" action="https://moncompte.ademe.fr/auth/realms/master/login-actions/authenticate?session_code=mUBgWEo8sV0N84KPcJnP6_BTD8kC-ZwJ7KuKIzuOXQ8&amp;execution=b1c3834c-0eb3-48d6-997a-3967843e9a97&amp;client_id=Librairie&amp;tab_id=X2YL8uNbNvQ&amp;client_data=eyJydSI6Imh0dHBzOi8vbGlicmFpcmllLmFkZW1lLmZyL29wZW5pZC1jb25uZWN0aW9uIiwicnQiOiJjb2RlIiwic3QiOiI0ZWQ4ODc2ZDNlNzZkMDM0M2Y0YzQ0MDdjMzFjOTcwMCJ9" method="post">
+                    <div class="form-group">
+                        <label for="username" class="pf-c-form__label pf-c-form__label-text">Email <span aria-hidden="true">*</span></label>
+                        <input tabindex="1" required aria-label="Email" id="username" class="pf-c-form-control" name="username" value=""  type="text" autofocus autocomplete="username" dir="ltr"
+                               
+                        />
+
+
+                    </div>
+
+                <div class="form-group">
+                    <label for="password" class="pf-c-form__label pf-c-form__label-text">Password <span aria-hidden="true">*</span></label>                    <div class="pf-c-input-group">
+
+                    <div class="pf-c-input-group" dir="ltr">
+                       <input tabindex="2" required aria-label="Password"  id="password" class="pf-c-form-control" name="password" type="password" autocomplete="current-password"
+                        />
+                        <button class="pf-c-button pf-m-control" type="button" aria-label="Show password"
+                                    aria-controls="password"  data-password-toggle tabindex="3" 
+                                    data-icon-show="fa fa-eye" data-icon-hide="fa fa-eye-slash"
+                                    data-label-show="Show password" data-label-hide="Hide password">
+                                <i class="fa fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+
+
+                </div>
+
+                    <div class="form-group login-pf-settings">
+                        <div id="kc-form-options">
+                            </div>
+                            <div class="">
+                                    <span><a tabindex="6" href="https://moncompte.ademe.fr/auth/realms/master/login-actions/reset-credentials?client_id=Librairie&amp;tab_id=X2YL8uNbNvQ&amp;client_data=eyJydSI6Imh0dHBzOi8vbGlicmFpcmllLmFkZW1lLmZyL29wZW5pZC1jb25uZWN0aW9uIiwicnQiOiJjb2RlIiwic3QiOiI0ZWQ4ODc2ZDNlNzZkMDM0M2Y0YzQ0MDdjMzFjOTcwMCJ9">Forgot Password?</a></span>
+                            </div>
+
+                      </div>   
+
+                  <div id="kc-form-buttons" class="form-group">
+                      <input type="hidden" id="id-hidden-input" name="credentialId" />
+                      <input tabindex="4" class="pf-c-button pf-m-primary pf-m-block btn-lg" name="login" id="kc-login" type="submit" value="Sign In"/>
+                  </div>    
+            </form>
+            </div>
+        </div>            
+             <script type="module" src="https://moncompte.ademe.fr/auth/resources/i4z4u/login/pns/js/passwordVisibility.js"></script>
+			 
+   
+         
+
+
+
+
+
+        </div>
+      </div>
+
+
+    <footer>
+        <hr/>
+<ol class="footer">
+<li >&copy; ADEME - <a href="https://agirpourlatransition.ademe.fr/" >Agence de la transition &eacute;cologique</a> </li>
+<li >20 avenue du Gr&eacute;sill&eacute;, BP 90406,49004 Angers Cedex 01 </li>
+<li ><a href="https://agirpourlatransition.ademe.fr/mentions-legales" >Mentions l&eacute;gales</a> - <a href="https://agirpourlatransition.ademe.fr/politique-protection-donnees-a-caractere-personnel" >Politique de protection des donn&eacute;es personnelles</a></li>
+</ol>
+</footer>
+    </div>
+  </div>
+</body>
+
+<!-- Mirrored from moncompte.ademe.fr/auth/realms/master/protocol/openid-connect/auth?response_type=code&redirect_uri=https%3A%2F%2Flibrairie.ademe.fr%2Fopenid-connection&client_id=Librairie&nonce=ef9a89fed341071f54e1defb04e7daf0&state=4ed8876d3e76d0343f4c4407c31c9700&scope=openid+openid by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 26 Feb 2026 10:56:01 GMT -->
+</html>

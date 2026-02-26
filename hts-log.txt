@@ -1,0 +1,149 @@
+HTTrack3.49-2 launched on Thu, 26 Feb 2026 11:00:05 at https://quefairedemesdechets.fr/ +*.quefairedemesdechets.fr/* +*.ademe.fr/* -*/api/* -*/search/* -*/carto/* -*.json
+(httrack https://quefairedemesdechets.fr/ -O ./quefairedemesdechets -w -r5 -p -N0 -%v -s1 +*.quefairedemesdechets.fr/* +*.ademe.fr/* -*/api/* -*/search/* -*/carto/* -*.json )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:00:06	Warning: 	Moved Permanently for https://quefairedemesdechets.fr/robots.txt
+11:00:06	Warning: 	File has moved from https://quefairedemesdechets.fr/robots.txt to https://quefairedemesdechets.ademe.fr/robots.txt
+11:00:07	Warning: 	Moved Permanently for https://quefairedemesdechets.fr/
+11:00:07	Warning: 	File has moved from https://quefairedemesdechets.fr/ to https://quefairedemesdechets.ademe.fr/
+11:25:20	Error: 	"Forbidden" (403) at link https://economie-circulaire.ademe.fr/dechets-activites-economiques (from https://quefairedemesdechets.ademe.fr/)
+11:25:20	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/chemise/
+11:25:20	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/chemise/ to /categories/vetements/
+11:25:26	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/bouteille-deau-en-plastique/
+11:25:26	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/bouteille-deau-en-plastique/ to /categories/emballages/emballages-en-plastique/
+11:25:34	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/poireaux/
+11:25:34	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/poireaux/ to /categories/biodechets/dechets-alimentaires/
+11:25:39	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/aspirateur/
+11:25:39	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/aspirateur/ to /categories/petit-electromenager/aspirateur/
+11:25:46	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/medicaments/
+11:25:46	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/medicaments/ to /categories/medicaments/
+11:25:50	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/chaise/
+11:25:50	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/chaise/ to /categories/meubles/
+11:27:39	Warning: 	Retry after error -2 (Receive Time Out) at link https://quefairedemesdechets.ademe.fr/static/dsfr/dist/icons/buildings/hotel-line.b8322c9166d8.svg (from https://quefairedemesdechets.ademe.fr/static/dsfr/dist/utility/utility.min.67bc459d5c03.css)
+11:28:26	Error: 	"Forbidden" (403) at link https://www.ademe.fr/ (from https://quefairedemesdechets.ademe.fr/qui-sommes-nous/)
+11:32:40	Warning: 	Moved Permanently for https://quefairedemesobjets.ademe.fr/robots.txt
+11:32:40	Warning: 	Warning moved treated for https://quefairedemesobjets.ademe.fr/robots.txt (real one is https://quefairedemesdechets.ademe.fr/robots.txt)
+11:32:40	Warning: 	Moved Permanently for https://quefairedemesobjets.ademe.fr/bonus-reparation/
+11:32:40	Warning: 	File has moved from https://quefairedemesobjets.ademe.fr/bonus-reparation/ to https://quefairedemesdechets.ademe.fr/bonus-reparation/
+11:35:21	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/boite-de-medicament-en-carton-vide/
+11:35:21	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/boite-de-medicament-en-carton-vide/ to /categories/medicaments/
+11:35:21	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/blister-de-medicament-vide/
+11:35:21	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/blister-de-medicament-vide/ to /categories/medicaments/
+11:35:21	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/flacon-de-sirop-de-medicament-en-verre-vide/
+11:35:21	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/flacon-de-sirop-de-medicament-en-verre-vide/ to /categories/medicaments/
+11:35:21	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/spray-de-medicament/
+11:35:21	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/spray-de-medicament/ to /categories/medicaments/
+11:35:41	Error: 	"Forbidden" (403) at link https://www.ademe.fr/presse/communique-national/allonger-la-duree-dusage-des-objets-un-gain-pour-la-planete-et-pour-le-porte-monnaie/ (from https://quefairedemesdechets.ademe.fr/categories/petit-electromenager/)
+11:45:20	Warning: 	Link https://agirpourlatransition.ademe.fr/flux-rss-agir not scanned (follow robots meta tag)
+11:45:20	Warning: 	Link https://agirpourlatransition.ademe.fr/qui-sommes-nous not scanned (follow robots meta tag)
+11:47:00	Error: 	"Forbidden" (403) at link https://www.ademe.fr/presse (from https://agirpourlatransition.ademe.fr/particuliers)
+11:47:01	Warning: 	Link https://agirpourlatransition.ademe.fr/accessibilite not scanned (follow robots meta tag)
+11:47:01	Warning: 	Link https://agirpourlatransition.ademe.fr/conditions-generales-dutilisation not scanned (follow robots meta tag)
+11:47:01	Warning: 	Link https://agirpourlatransition.ademe.fr/politique-protection-donnees-caractere-personnel not scanned (follow robots meta tag)
+11:47:01	Warning: 	Link https://agirpourlatransition.ademe.fr/mentions-legales not scanned (follow robots meta tag)
+11:54:49	Warning: 	Link https://agirpourlatransition.ademe.fr/politique-cookies not scanned (follow robots meta tag)
+11:54:49	Warning: 	Link https://agirpourlatransition.ademe.fr/agirpourlatransition-site-web-ecoconcu not scanned (follow robots meta tag)
+11:55:58	Warning: 	Moved Permanently for https://quefairedemesobjets.ademe.fr/
+11:55:58	Warning: 	File has moved from https://quefairedemesobjets.ademe.fr/ to https://quefairedemesdechets.ademe.fr/
+11:55:58	Warning: 	Moved Permanently for https://quefairedemesdechets.ademe.fr/comment-ça-marche/
+11:55:58	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/comment-ça-marche/ to /sources-donnees/
+11:55:58	Warning: 	Found for https://quefairedemesdechets.ademe.fr/dechet/manteau/
+11:55:58	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/dechet/manteau/ to /categories/vetements/
+11:55:58	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/i (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:58	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/Firefox/ (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Warning: 	Note: due to https://lirl.infos.ademe.fr remote robots.txt rules, links beginning with these path will be forbidden: / (see in the options to disable this)
+11:55:59	Warning: 	Found for https://lirl.infos.ademe.fr/
+11:55:59	Warning: 	File has moved from https://lirl.infos.ademe.fr/ to https://infos.ademe.fr/
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/feed/ (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/comments/feed/ (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2Feconomie-circulaire-dechets%2F2025%2Freparer-plutot-que-jeter-ou-en-sont-les-francais%2F (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2Feconomie-circulaire-dechets%2F2025%2Freparer-plutot-que-jeter-ou-en-sont-les-francais%2F&format=xml (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/ (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/wp/v2/post-infos/10845448 (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/?p=10845448 (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Error: 	"Not Found" (404) at link https://infos.ademe.fr/cdn-cgi/l/email-protection (from https://infos.ademe.fr/economie-circulaire-dechets/2025/reparer-plutot-que-jeter-ou-en-sont-les-francais/)
+11:55:59	Warning: 	Link https://infos.ademe.fr/mentions-legales/ not scanned (follow robots meta tag)
+11:55:59	Warning: 	Link https://infos.ademe.fr/politique-de-protection-des-donnees-a-caractere-personnel/ not scanned (follow robots meta tag)
+11:55:59	Warning: 	Link https://infos.ademe.fr/politique-des-cookies/ not scanned (follow robots meta tag)
+11:56:00	Warning: 	Note: due to https://longuevieauxobjets.ademe.fr remote robots.txt rules, links beginning with these path will be forbidden: /api/, /en/search/, /recherche/, /*?author=*, /*?category=*, /*?source=*, /*?tag=*, /*?year=*, /*?page=*, /*?date_from=*, /*?date_to=* (see in the options to disable this)
+11:56:00	Warning: 	Moved Permanently for https://longuevieauxobjets.ademe.fr/reutiliser-nos-outils/?mtm_campaign=widget
+11:56:00	Warning: 	File has moved from https://longuevieauxobjets.ademe.fr/reutiliser-nos-outils/?mtm_campaign=widget to /lacarte/
+11:56:00	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/consommer-autrement/e,location.href (from https://librairie.ademe.fr/consommer-autrement/7878-comment-faire-le-menage-de-facon-plus-ecologique-.html)
+11:56:01	Warning: 	Link https://moncompte.ademe.fr/auth/realms/master/protocol/openid-connect/auth?response_type=code&redirect_uri=https%3A%2F%2Flibrairie.ademe.fr%2Fopenid-connection&client_id=Librairie&nonce=ef9a89fed341071f54e1defb04e7daf0&state=4ed8876d3e76d0343f4c4407c31c9700&scope=openid+openid not scanned (follow robots meta tag)
+11:56:01	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/"https:////www.handicapzero.org//conso//ademe//confort-interieur//guides-confort-interieur//comment-faire-le-menage-de-facon-plus-ecologique/" (from https://librairie.ademe.fr/consommer-autrement/7878-comment-faire-le-menage-de-facon-plus-ecologique-.html)
+11:56:01	Warning: 	Link https://cloud.contact.ademe.fr/librairie-contact not scanned (follow robots meta tag)
+11:56:02	Warning: 	Moved Permanently for https://presse.ademe.fr/robots.txt
+11:56:02	Warning: 	File has moved from https://presse.ademe.fr/robots.txt to https://www.ademe.fr/presse/robots.txt
+11:56:02	Warning: 	Moved Permanently for https://presse.ademe.fr/
+11:56:02	Warning: 	File has moved from https://presse.ademe.fr/ to https://www.ademe.fr/presse/
+11:56:02	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/economie-circulaire-et-dechets/e,location.href (from https://librairie.ademe.fr/economie-circulaire-et-dechets/5241-evaluation-de-l-impact-environnemental-d-un-ensemble-de-produits-reconditionnes.html)
+11:56:03	Warning: 	Moved Permanently for filieres-rep.ademe.fr/robots.txt
+11:56:03	Warning: 	Redirected link is identical because of 'URL Hack' option: filieres-rep.ademe.fr/robots.txt and https://filieres-rep.ademe.fr/robots.txt
+11:56:03	Warning: 	Warning moved treated for filieres-rep.ademe.fr/robots.txt (real one is https://filieres-rep.ademe.fr/robots.txt)
+11:56:03	Warning: 	Moved Permanently for filieres-rep.ademe.fr/
+11:56:03	Warning: 	Redirected link is identical because of 'URL Hack' option: filieres-rep.ademe.fr/ and https://filieres-rep.ademe.fr/
+11:56:03	Warning: 	File has moved from filieres-rep.ademe.fr/ to https://filieres-rep.ademe.fr/
+11:56:03	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/"http:////filieres-rep.ademe.fr/">filieres-rep.ademe.fr<//a><//strong><//p>/n","description_short":"<p>Bilan (from https://librairie.ademe.fr/economie-circulaire-et-dechets/7855-elements-d-ameublement-donnees-2023-9791029724879.html)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/i (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/Firefox/ (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2Fsociete-politiques-publiques%2F2025%2Fune-treve-contre-la-surproduction-de-livres%2F (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2Fsociete-politiques-publiques%2F2025%2Fune-treve-contre-la-surproduction-de-livres%2F&format=xml (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/wp/v2/post-infos/10810827 (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/?p=10810827 (from https://infos.ademe.fr/societe-politiques-publiques/2025/une-treve-contre-la-surproduction-de-livres/)
+11:56:03	Error: 	"Forbidden" (403) at link https://www.ademe.fr/presse/communique-national/tri-a-la-source-des-biodechets-tous-mobilises-pour-valoriser-ces-ressources-encore-trop-gaspillees/ (from https://quefairedemesdechets.ademe.fr/categories/biodechets/)
+11:56:03	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/"https:////www.handicapzero.org//conso//ademe//bouger-travailler-jardiner//guides-bouger-travailler-jardiner//comment-reussir-son-compost/" (from https://librairie.ademe.fr/economie-circulaire-et-dechets/7447-comment-reussir-son-compost--9791029723223.html)
+11:56:03	Warning: 	Link https://agirpourlatransition.ademe.fr/acteurs-education/demarches not scanned (follow robots meta tag)
+11:56:03	Error: 	"Not Found" (404) at link https://agirpourlatransition.ademe.fr/themes/custom/agir_theme/public/img/Republique-francaise-logo.svg (from https://agirpourlatransition.ademe.fr/themes/custom/agir_theme/public/img/logo-republique-francaise.svg)
+11:56:03	Error: 	"Not Found" (404) at link https://agirpourlatransition.ademe.fr/themes/custom/agir_theme/public/img/LogoAdeme2020_RVB.svg (from https://agirpourlatransition.ademe.fr/themes/custom/agir_theme/public/img/logo-ademe.svg)
+11:56:04	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/batiment/e,location.href (from https://librairie.ademe.fr/batiment/8763-10630-comment-changer-de-chauffage--9791029726163.html)
+11:56:04	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/"https:////www.handicapzero.org//conso//ademe//sobriete-energetique//guides-sobriete-energetique//changer-de-chauffage/" (from https://librairie.ademe.fr/batiment/8763-10630-comment-changer-de-chauffage--9791029726163.html)
+11:56:04	Error: 	"Not Found" (404) at link https://cloud.contact.ademe.fr/exemple-bilanGES (from https://cloud.contact.ademe.fr/inscription-newsletters-magazines)
+11:56:04	Warning: 	Link https://cloud.contact.ademe.fr/protection-donnees not scanned (follow robots meta tag)
+11:56:04	Warning: 	Link https://cloud.contact.ademe.fr/mentions-legales not scanned (follow robots meta tag)
+11:56:04	Warning: 	Link https://cloud.contact.ademe.fr/cgu not scanned (follow robots meta tag)
+11:56:04	Warning: 	Link https://cloud.contact.ademe.fr/politique-cookies not scanned (follow robots meta tag)
+11:56:04	Warning: 	Link https://cloud.contact.ademe.fr/accessibilite not scanned (follow robots meta tag)
+11:56:04	Error: 	"Not Found" (404) at link https://librairie.ademe.fr/e,location.href (from https://librairie.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/i (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/Firefox/ (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2F (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finfos.ademe.fr%2F&format=xml (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/wp-json/wp/v2/pages/623555 (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/page/2/ (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/page/3/ (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/page/4/ (from https://infos.ademe.fr/)
+11:56:05	Error: 	"Forbidden" (403) at link https://infos.ademe.fr/page/83/ (from https://infos.ademe.fr/)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue-rex/retour-experience not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/entreprises/evenements/agenda/evenement not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/entreprises/actualites not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/entreprises/actualites/actualite not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/collectivites/aides-financieres/catalogue-rex/retour-experience not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/collectivites/evenements/agenda not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/collectivites/evenements/agenda/evenement not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/collectivites/actualites not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/collectivites/actualites/actualite not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/acteurs-education/demarches/inspirante not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/acteurs-education/actualites not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://agirpourlatransition.ademe.fr/acteurs-education/actualites/actu not scanned (follow robots meta tag)
+11:56:05	Warning: 	Link https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire/full?p=%2Fdata-fair%2Fembed%2Fdataset%2Flongue-vie-aux-objets-acteurs-de-leconomie-circulaire%2Ftable not scanned (follow robots meta tag)
+11:56:06	Error: 	"Not Found" (404) at link https://data.ademe.fr/datasets/"https://quefairedemesdechets.ademe.fr/qui-sommes-nous/">Que (from https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire)
+11:56:06	Error: 	"Not Found" (404) at link https://data.ademe.fr/datasets/"https://quefairedemesdechets.ademe.fr/sources-donnees/">différentes (from https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire)
+11:56:07	Warning: 	Permanent Redirect for data.ademe.fr/robots.txt
+11:56:07	Warning: 	Redirected link is identical because of 'URL Hack' option: data.ademe.fr/robots.txt and https://data.ademe.fr/robots.txt
+11:56:07	Warning: 	Warning moved treated for data.ademe.fr/robots.txt (real one is https://data.ademe.fr/robots.txt)
+11:56:07	Warning: 	Permanent Redirect for data.ademe.fr/
+11:56:07	Warning: 	Redirected link is identical because of 'URL Hack' option: data.ademe.fr/ and https://data.ademe.fr/
+11:56:07	Warning: 	File has moved from data.ademe.fr/ to https://data.ademe.fr
+11:56:07	Warning: 	Moved Permanently for https://quefairedemesdechets.ademe.fr/nos-outils/une-base-de-donnees-des-acteurs-de-leconomie-circulaire-en-france/
+11:56:07	Warning: 	File has moved from https://quefairedemesdechets.ademe.fr/nos-outils/une-base-de-donnees-des-acteurs-de-leconomie-circulaire-en-france/ to /nos-outils/donnees-ouvertes/
+11:56:07	Warning: 	Link https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire/full not scanned (follow robots meta tag)
+11:56:07	Warning: 	Link https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire/api-doc not scanned (follow robots meta tag)
+11:56:07	Error: 	"Forbidden" (403) at link https://www.ademe.fr/content/contacter (from https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire)
+11:56:07	Error: 	"Not Found" (404) at link https://data.ademe.fr/https: (from https://data.ademe.fr/datasets/longue-vie-aux-objets-acteurs-de-leconomie-circulaire)
+
+HTTrack Website Copier/3.49-2 mirror complete in 56 minutes 2 seconds : 2713 links scanned, 2628 files written (207128423 bytes overall) [115273196 bytes received at 34287 bytes/sec], 125606069 bytes transferred using HTTP compression in 1837 files, ratio 21%, 12.4 requests per connection
+(45 errors, 93 warnings, 0 messages)
